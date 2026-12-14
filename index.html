@@ -212,11 +212,26 @@ html,body{margin:0;padding:0;background:#fff}
 #mm-home .motion-hero[data-scene="1"]{--stripe:#f5c4b4}
 #mm-home .motion-hero[data-scene="2"]{--stripe:#a5cfde}
 #mm-home .motion-hero[data-scene="3"]{--stripe:#ffed48}
-#mm-home .scene[aria-hidden=false] .hero-line,#mm-home .scene[aria-hidden=false] .hero-lead{animation:mm-appear .43s cubic-bezier(.16,.78,.22,1) both}
-#mm-home .scene[aria-hidden=false] .hero-line:nth-child(2){animation-delay:.065s}
-#mm-home .scene[aria-hidden=false] .hero-line:nth-child(3){animation-delay:.13s}
-#mm-home .scene[aria-hidden=false] .hero-lead{animation-delay:.16s}
-#mm-home .scene[aria-hidden=false] em:before{animation:mm-highlight .5s .25s ease-out both}
+@keyframes mm-copy-in{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
+}
+#mm-home .scene[aria-hidden=false] .hero-line,
+#mm-home .scene[aria-hidden=false] .hero-lead{
+  animation:mm-copy-in 1s ease-out both
+}
+#mm-home .scene[aria-hidden=false] .hero-line:nth-child(2){
+  animation-delay:.22s
+}
+#mm-home .scene[aria-hidden=false] .hero-line:nth-child(3){
+  animation-delay:.44s
+}
+#mm-home .scene[aria-hidden=false] .hero-lead{
+  animation-delay:.65s
+}
+#mm-home .scene[aria-hidden=false] em:before{
+  animation:mm-highlight .85s .75s ease-out both
+}
 #mm-home .hero-lead{font-size:clamp(16px,1.15vw,18.72px);line-height:2.03;letter-spacing:.025em;font-weight:500;margin-top:clamp(21px,2.1vw,38px)}
 #mm-home .hero-lead span{display:inline}
 #mm-home .hero-art{position:relative;width:105%;margin-left:-1%;margin-top:1%}
