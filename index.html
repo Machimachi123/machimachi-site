@@ -1141,7 +1141,7 @@ html,body{margin:0;padding:0;background:#fff}
       frame = now;
     }, step = function(now) {
       if (!host.isConnected) return;
-      time = (time + Math.max(0, now - prev) / 1e3) % duration;
+      time = (time + Math.max(0, now - prev) / 1250) % duration;
       prev = now;
       draw();
       request = requestAnimationFrame(step);
