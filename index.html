@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社 街々｜machimachi</title>
+<meta name="description" content="街々は、福島を拠点に、地域の人と事業をつくり、運営まで担うまちづくり会社です。歩道や空きビルに残された余白と、そこで何かを始めたい人をつなぎます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="株式会社 街々｜machimachi">
+<meta property="og:description" content="街の余白を、続く商いに変える。地域の人と事業をつくり、運営まで担うまちづくり会社です。">
+<meta property="og:locale" content="ja_JP">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<style>
+html,body{margin:0;padding:0;background:#fff}
+#mm-home{position:relative;isolation:isolate;overflow-x:clip;width:var(--mm-width,100%);max-width:none;text-align:left;padding:0;box-sizing:border-box}
+#mm-home *,#mm-home *::before,#mm-home *::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:currentColor}
+#mm-home *{margin:0;padding:0;background:none;box-shadow:none;font:inherit;letter-spacing:inherit;color:inherit;text-align:inherit;text-transform:none;text-decoration:none;float:none}
+#mm-home p,#mm-home h1,#mm-home h2,#mm-home h3,#mm-home dl,#mm-home dt,#mm-home dd,#mm-home li,#mm-home ul,#mm-home article,#mm-home header,#mm-home footer,#mm-home details,#mm-home section,#mm-home nav{margin:0;padding:0}
+#mm-home ul{list-style:none}
+#mm-home a,#mm-home button{background:none;border:0;border-radius:0;appearance:none;min-width:0;min-height:0;box-shadow:none}
+#mm-home strong{font-weight:700}
+#mm-home svg,#mm-home canvas{display:block;vertical-align:middle}
+#mm-home svg:not([fill]){fill:none}
+#mm-home svg[stroke="currentColor"]{stroke:currentColor}
+#mm-home template,#mm-home [hidden]{display:none!important}
+
+#mm-home {
+  --ink:#181b1a;--muted:#555e58;--line:#d3d8d2;--ito:#8b2825;--asano:#43bda9;--owada:#fff200;--sato:#004966;
+  --green:#193f34;--paper:#f7f5ee;
+  --four-colors:linear-gradient(90deg,var(--ito) 0 25%,var(--asano) 25% 50%,var(--owada) 50% 75%,var(--sato) 75% 100%);
+  --header:clamp(86px,7.9vw,118px);
+  color-scheme:light;
+}
+#mm-home *{box-sizing:border-box}
+#mm-home{scroll-behavior:smooth;scroll-padding-top:var(--header)}
+#mm-home{margin:0;background:white;color:var(--ink);font-family:Arial,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.95;letter-spacing:.024em;-webkit-font-smoothing:antialiased;line-break:strict}
+#mm-home button,#mm-home input,#mm-home textarea,#mm-home select{font:inherit}
+#mm-home a{color:inherit;text-decoration:none}
+#mm-home button,#mm-home a,#mm-home input,#mm-home select,#mm-home textarea,#mm-home summary{-webkit-tap-mm-highlight-color:transparent}
+#mm-home button,#mm-home a,#mm-home summary{touch-action:manipulation}
+#mm-home button,#mm-home summary{cursor:pointer}
+#mm-home button:disabled{cursor:wait;opacity:.6}
+#mm-home :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+#mm-home ::selection{background:var(--green);color:white}
+#mm-home h1,#mm-home h2,#mm-home h3,#mm-home p{margin:0}
+#mm-home img{display:block;max-width:100%}
+#mm-home .section-shell{width:min(88%,1400px);margin-inline:auto}
+#mm-home .section-space{padding-block:clamp(80px,8.4vw,138px)}
+#mm-home .site-header{position:sticky;top:0;background:#fff;z-index:20}
+#mm-home .header-inner{display:flex;align-items:center;justify-content:space-between;height:var(--header);width:min(91%,1480px)}
+#mm-home .wordmark{display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif;font-size:clamp(29px,2.45vw,39px);line-height:.76;font-weight:800;letter-spacing:-.065em;width:max-content;padding-bottom:4px}
+#mm-home .wordmark span+span{margin-top:2px}
+#mm-home .brand-lockup{color:#000;display:inline-flex;align-items:center;gap:16px;flex-shrink:0;width:max-content}
+#mm-home .brand-mark{width:auto;height:clamp(48px,4vw,62px);flex-shrink:0}
+#mm-home .header-actions,#mm-home .main-nav,#mm-home .language-switch,#mm-home .nav-contact{display:flex;align-items:center}
+#mm-home .header-actions{gap:clamp(22px,3.1vw,54px)}
+#mm-home .main-nav{gap:clamp(18px,2.45vw,42px);font-size:15px;font-weight:700;white-space:nowrap}
+#mm-home .main-nav a,#mm-home .language-switch a{display:grid;align-items:center;min-height:44px;position:relative}
+#mm-home .main-nav a:after{content:"";position:absolute;bottom:3px;left:0;width:100%;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+#mm-home .main-nav a:hover:after{transform:scaleX(1)}
+#mm-home .language-switch{gap:9px;font-size:14px}
+#mm-home .language-switch span{color:#a3a5a3}
+#mm-home .language-switch a{color:var(--muted)}
+#mm-home .language-switch a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:5px}
+#mm-home .nav-contact{gap:11px;background:var(--ink);color:white;padding:11px 23px;font-weight:600;font-size:14.4px;transition:background .2s}
+#mm-home .nav-contact:hover{background:var(--green)}
+#mm-home .menu-toggle{display:none}
+#mm-home .paper{background:var(--paper)}
+#mm-home .split{display:grid;grid-template-columns:24% minmax(0,1fr);gap:3%}
+#mm-home .section-label{display:flex;align-items:flex-start;flex-direction:column;gap:7px;font-size:14.24px;font-weight:600;line-height:1.65;padding-top:10px}
+#mm-home .section-label span:first-child{font-family:Arial,sans-serif;letter-spacing:.115em;font-weight:700;font-size:14px}
+#mm-home .section-label span+span{font-weight:500;color:var(--muted)}
+#mm-home h2,#mm-home h3{font-weight:700;line-break:strict;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+#mm-home h2{font-size:clamp(32px,3.32vw,53.12px);letter-spacing:.035em;line-height:1.48}
+#mm-home h2>span{display:block}
+#mm-home h3{font-size:clamp(18.88px,1.7vw,26.88px);line-height:1.6}
+#mm-home h3+p{margin-top:13px}
+#mm-home .about h2{font-size:clamp(32px,3.85vw,64px)}
+#mm-home .about-text{max-width:47em;display:grid;gap:16px;margin-top:32px;font-size:clamp(16px,1.17vw,18.56px);line-height:2.1}
+#mm-home .pledges,#mm-home .practice,#mm-home .join-body{display:grid;margin-top:clamp(44px,5.3vw,92px);grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,105px)}
+#mm-home .pledges{grid-template-columns:repeat(3,1fr);gap:4.4%}
+#mm-home .pledges h3 span{display:block;margin-top:3px;font-size:14px;line-height:1.6;font-weight:400;letter-spacing:.045em;color:#6b6b6b}
+#mm-home .pledges article,#mm-home .join-body article{border-top:1px solid var(--ink);padding-top:25px}
+#mm-home .pm{margin-top:44px}
+#mm-home .pm>p,#mm-home .cycle p,#mm-home .contact-intro>p{max-width:44em}
+#mm-home .responsible{font-size:14.32px;color:var(--muted);margin-top:12px}
+#mm-home .practice h3{border-bottom:1.5px solid var(--ink);display:flex;flex-wrap:wrap;gap:18px;align-items:center;padding-bottom:19px}
+#mm-home .practice h3 span{display:inline-block;padding:4px 12px;background:var(--sato);color:white;font-size:14.4px;font-weight:600;letter-spacing:.075em}
+#mm-home .practice>div+div h3 span{background:#ffe558;color:var(--ink)}
+#mm-home summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:15px}
+#mm-home summary::-webkit-details-marker{display:none}
+#mm-home details{border-bottom:1px solid #c6cbc6}
+#mm-home details[open]{padding-bottom:25px}
+#mm-home .expand{width:18px;height:18px;flex:none;display:grid;place-items:center;position:relative;margin-right:4px}
+#mm-home .expand:before,#mm-home .expand:after{position:absolute;content:"";height:1.8px;width:100%;background:currentColor;transition:transform .2s}
+#mm-home .expand:after{transform:rotate(90deg)}
+#mm-home details[open] .expand:after{transform:none}
+#mm-home .axis summary{font-size:18px;font-weight:600;padding:19px 0}
+#mm-home summary:hover{color:var(--ito)}
+#mm-home .cycle{background:var(--green);color:white;padding-block:clamp(64px,6.2vw,100px)}
+#mm-home .cycle h2{font-size:clamp(27.68px,2.7vw,43.2px);color:#fff2ac}
+#mm-home .cycle .section-label span,#mm-home .contact .section-label span{color:white}
+#mm-home .cycle p{margin-top:24px;line-height:2.1}
+#mm-home .caption{margin-top:22px;font-size:14px;color:var(--muted)}
+#mm-home .roster{border-top:1px solid #c6cbc6;margin-top:56px}
+#mm-home .member[data-tone=ito]{--tone:var(--ito)}#mm-home .member[data-tone=asano]{--tone:var(--asano)}
+#mm-home .member[data-tone=owada]{--tone:var(--owada)}#mm-home .member[data-tone=sato]{--tone:var(--sato)}
+#mm-home .member summary{display:grid;grid-template-columns:25% 34% 1fr 24px;gap:2%;padding:31px 0;position:relative}
+#mm-home .member-title{display:grid;gap:5px;border-left:6px solid var(--tone);padding-left:clamp(15px,1.7vw,30px);font-size:15.04px;line-height:1.6}
+#mm-home .member-title span,#mm-home .member-name span,#mm-home .member-org{font-size:14.4px;font-weight:400}
+#mm-home .member-name{font-size:clamp(21.6px,2vw,32px);font-weight:700;line-height:1.6;letter-spacing:.05em}
+#mm-home .member-name span{display:block;letter-spacing:.04em;color:var(--muted)}
+#mm-home .member-detail{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:12px 0 24px}
+#mm-home .member-detail h3{font-size:16.8px;color:var(--green);margin-bottom:10px}
+#mm-home .member-detail p+h3{margin-top:18px}
+#mm-home .member-detail li{font-size:16px;display:grid;grid-template-columns:4.5em 1fr;gap:8px;line-height:1.85;margin-bottom:14px}
+#mm-home .member-detail li span{font-variant-numeric:tabular-nums}
+#mm-home .company-mark{margin-top:43px}
+#mm-home .company dl,#mm-home .levels{border-top:1px solid var(--line)}
+#mm-home .company dl>div{display:grid;grid-template-columns:25% minmax(0,1fr);gap:16px;border-bottom:1px solid var(--line);padding:20px 0}
+#mm-home .company dt,#mm-home .levels dt{font-weight:600}
+#mm-home .join-body article{padding-top:30px}
+#mm-home .join-link{font-size:16px;display:inline-block;border-bottom:1.5px solid;line-height:1.9;font-weight:700;margin-top:22px;padding:5px 0}
+#mm-home .join-link:hover,#mm-home .back-top:hover{color:var(--ito)}
+#mm-home .join-link+p{margin-top:50px}
+#mm-home .levels{margin-top:21px}
+#mm-home .levels>div{border-bottom:1px solid var(--line);padding:18px 0}
+#mm-home .levels dt{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+#mm-home .levels dt span{font-size:16px;font-variant-numeric:tabular-nums}
+#mm-home .levels dd{margin-top:6px}
+#mm-home .contact{position:relative;background:#202522;color:#fff}
+#mm-home .contact:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--four-colors)}
+#mm-home .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:8%}
+#mm-home .contact-grid>div{min-width:0}
+#mm-home .contact-intro h2{font-size:clamp(28px,3.03vw,50.4px);margin:46px 0 22px}
+#mm-home .contact-intro>p{line-height:2.15;color:#d9ded9;max-width:26em}
+#mm-home .contact button:focus-visible,#mm-home .contact a:focus-visible,#mm-home .contact input:focus-visible,#mm-home .contact textarea:focus-visible,#mm-home .contact select:focus-visible{outline-color:#fff}
+#mm-home .site-footer{display:flex;align-items:center;gap:36px;min-height:150px}
+#mm-home .site-footer>p{font-size:13.12px;color:var(--muted)}
+#mm-home .back-top{font-size:14px;letter-spacing:.08em;margin-left:auto;font-weight:600}
+#mm-home .skip-link{position:fixed;top:10px;left:10px;padding:10px;background:white;z-index:100;transform:translateY(-160%)}
+#mm-home .skip-link:focus{transform:translateY(0)}
+#mm-home .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1100px){
+ #mm-home .section-shell{width:91%}#mm-home .main-nav{font-size:14px;gap:18px}#mm-home .header-actions{gap:22px}#mm-home .nav-contact{padding:10px 16px}
+ #mm-home .member summary{grid-template-columns:30% 31% 1fr 22px}#mm-home .member-title{font-size:14px}#mm-home .contact-grid{gap:5%}
+}
+@media(max-width:980px){
+ #mm-home .menu-toggle{display:grid;order:4;width:44px;height:44px;place-items:center}
+ #mm-home .main-nav{display:none;position:absolute;inset:100% 0 auto;background:white;padding:12px 5% 32px;box-shadow:0 20px 24px #12191012}
+ #mm-home .main-nav.is-open{display:grid;gap:0}#mm-home .main-nav a{padding:9px 0;min-height:54px;border-top:1px solid var(--line);font-size:16px}
+ #mm-home .main-nav a:after{display:none}#mm-home .contact-grid{grid-template-columns:1fr;gap:36px}#mm-home .contact-intro>p{max-width:44em}
+ #mm-home .contact-intro h2{margin-top:26px}#mm-home .contact-intro h2 span{display:inline}
+ #mm-home .contact-form-wrap{width:100%}#mm-home .company dl>div{grid-template-columns:26% 1fr}
+ #mm-home .member summary{grid-template-columns:36% 1fr 22px;column-gap:4%;row-gap:4px}#mm-home .member-org{grid-column:2}#mm-home .member .expand{grid-column:3;grid-row:1 / span 2}
+ #mm-home .pledges h3{font-size:17.28px}
+}
+@media(max-width:720px){
+ #mm-home{--header:76px}
+ #mm-home .section-shell{width:88%}#mm-home .section-space{padding-block:66px}#mm-home .header-inner{width:90%}
+ #mm-home .wordmark{font-size:25px}#mm-home .brand-mark{height:40px}#mm-home .brand-lockup{gap:11px}
+ #mm-home .header-actions{gap:12px}#mm-home .language-switch{gap:6px}#mm-home .menu-toggle{margin-right:-9px}
+ #mm-home .nav-contact{padding:0;justify-content:center;background:white;color:var(--ink);width:35px;height:44px}
+ #mm-home .nav-contact:hover{background:white;color:var(--ito)}#mm-home .nav-contact svg{width:21px;height:21px}#mm-home .nav-contact span{display:none}
+ #mm-home .split{display:block}#mm-home .section-label{flex-direction:row;gap:15px;align-items:baseline;padding-top:0;margin-bottom:26px}
+ #mm-home h2,#mm-home .about h2{font-size:clamp(24.8px,6.48vw,32px);letter-spacing:.008em}
+ #mm-home .about h2{font-size:clamp(26.4px,7.04vw,36px)}#mm-home .about-text{margin-top:22px;line-height:1.95}
+ #mm-home .pledges,#mm-home .practice,#mm-home .join-body,#mm-home .member-detail{grid-template-columns:1fr;gap:36px}
+ #mm-home .pledges{gap:23px}#mm-home .pledges article{padding-top:19px}#mm-home .pledges h3{font-size:19.04px}
+ #mm-home h3+p{margin-top:9px}#mm-home .pm{margin-top:27px}
+ #mm-home .roster{margin-top:38px}#mm-home .member summary{grid-template-columns:1fr 25px;gap:8px 20px;padding:24px 0}
+ #mm-home .member .expand{grid-column:2;grid-row:1 / span 3}#mm-home .member-title{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap;padding-left:10px}
+ #mm-home .member-name,#mm-home .member-org{grid-column:1}#mm-home .member-name{display:flex;gap:10px 15px;flex-wrap:wrap;align-items:baseline}
+ #mm-home .member-name span,#mm-home .member-org,#mm-home .member-title span{font-size:14px}
+ #mm-home .company-mark{display:none}#mm-home .company dl>div{grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:16px 0}
+ #mm-home .join-link+p{margin-top:34px}#mm-home .contact-intro h2{margin-top:0;font-size:clamp(24.8px,6.8vw,33.6px)}
+ #mm-home .contact-intro h2 span{display:block}#mm-home .contact .form-progress{gap:14px}#mm-home .progress-rule{width:9vw}
+ #mm-home .site-footer{min-height:140px;padding-block:34px;display:grid;grid-template-columns:1fr auto;gap:24px 15px}
+ #mm-home .back-top{grid-column:2;grid-row:1;font-size:12.8px}#mm-home .site-footer>p{grid-column:1 / -1;grid-row:2}
+}
+@media(max-width:370px){#mm-home .header-actions{gap:4px}#mm-home .member-title{display:grid}#mm-home .nav-contact{width:32px}#mm-home .brand-lockup{gap:7px}#mm-home .section-shell{width:90%}}
+@media(prefers-reduced-motion:reduce){#mm-home{scroll-behavior:auto}#mm-home *,#mm-home *:before,#mm-home *:after{animation:none!important;transition:none!important}}
+
+#mm-home .site-page[lang="en"]{letter-spacing:0;line-height:1.75}
+#mm-home .site-page[lang="en"] :is(h2,h3,.member-name){letter-spacing:-.02em;word-break:normal;line-height:1.3}
+#mm-home .site-page[lang="en"] .member-name span{margin-top:6px}
+#mm-home .site-page[lang="en"] .member-detail h3{margin-bottom:14px}
+#mm-home .site-page[lang="en"] .form-progress{gap:12px}
+@media(max-width:720px){
+ #mm-home .site-page[lang="en"] .company dl>div{display:block}
+ #mm-home .site-page[lang="en"] .company dt{margin-bottom:6px}
+ #mm-home .site-page[lang="en"] .member-title{display:grid}
+}
+
+#mm-home .motion-hero{position:relative;isolation:isolate}
+#mm-home .motion-hero:after{content:"";display:block;background:var(--four-colors);height:6px}
+#mm-home .hero-layout{display:grid;grid-template-columns:43% 57%;align-items:center;min-height:min(calc(94svh - var(--header)),860px);padding-top:clamp(24px,3vw,58px);grid-template-rows:1fr auto}
+#mm-home .hero-copy{position:relative;z-index:1;padding-left:2.5%}
+#mm-home .hero-signature{display:flex;align-items:center;gap:16px;font-size:clamp(15.04px,1.16vw,19.68px);font-weight:700;letter-spacing:.09em;margin-bottom:clamp(19px,1.8vw,30px)}
+#mm-home .mini-rule{display:inline-block;width:40px;height:3px;background:var(--ink)}
+#mm-home .scenes{display:grid}
+#mm-home .scene{grid-area:1/1;align-self:start;visibility:hidden}
+#mm-home .scene[aria-hidden=false]{visibility:visible}
+#mm-home .headline{font-size:clamp(32px,5.16vw,83.68px);line-height:1.39;letter-spacing:.035em;font-weight:800;margin-left:-.05em}
+#mm-home .hero-line{display:block;width:max-content}
+#mm-home .hero-line em{font-style:normal;position:relative;display:inline-block}
+#mm-home .hero-line em:before{content:"";position:absolute;left:0;right:0;bottom:.1em;height:.24em;z-index:-1;background:var(--stripe);transform-origin:left}
+#mm-home .motion-hero[data-scene="0"]{--stripe:#95dfcd}
+#mm-home .motion-hero[data-scene="1"]{--stripe:#f5c4b4}
+#mm-home .motion-hero[data-scene="2"]{--stripe:#a5cfde}
+#mm-home .motion-hero[data-scene="3"]{--stripe:#ffed48}
+#mm-home .scene[aria-hidden=false] .hero-line,#mm-home .scene[aria-hidden=false] .hero-lead{animation:mm-appear .43s cubic-bezier(.16,.78,.22,1) both}
+#mm-home .scene[aria-hidden=false] .hero-line:nth-child(2){animation-delay:.065s}
+#mm-home .scene[aria-hidden=false] .hero-line:nth-child(3){animation-delay:.13s}
+#mm-home .scene[aria-hidden=false] .hero-lead{animation-delay:.16s}
+#mm-home .scene[aria-hidden=false] em:before{animation:mm-highlight .5s .25s ease-out both}
+#mm-home .hero-lead{font-size:clamp(16px,1.15vw,18.72px);line-height:2.03;letter-spacing:.025em;font-weight:500;margin-top:clamp(21px,2.1vw,38px)}
+#mm-home .hero-lead span{display:inline}
+#mm-home .hero-art{position:relative;width:105%;margin-left:-1%;margin-top:1%}
+#mm-home .hero-art canvas{width:100%;height:auto;display:block;aspect-ratio:45/34;pointer-events:none}
+#mm-home .hero-foot{display:flex;align-items:center;justify-content:space-between;grid-column:1/-1;margin:clamp(22px,3.4vw,70px) 0 clamp(26px,3.3vw,60px);padding-left:1%}
+#mm-home .scene-controls{display:flex;align-items:center;gap:clamp(17px,2vw,34px)}
+#mm-home .scene-controls button,#mm-home .scroll-link{min-height:44px;display:flex;align-items:center;justify-content:center;position:relative;white-space:nowrap;font-size:14.56px;font-weight:600}
+#mm-home .playback{width:44px;border-radius:50%;border:1px solid #b1b5b0;transition:background .2s}
+#mm-home .playback:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+#mm-home .choice{color:#626862}
+#mm-home .choice[aria-pressed=true],#mm-home .choice:hover{color:var(--ink)}
+#mm-home .choice:after{position:absolute;bottom:3px;left:0;right:0;height:2px;background:var(--ink);content:"";transform:scaleX(0);transition:transform .25s}
+#mm-home .choice[aria-pressed=true]:after,#mm-home .choice:hover:after{transform:scaleX(1)}
+#mm-home .jump{width:32px}
+#mm-home .scroll-link{gap:16px;font-size:13px;letter-spacing:.17em}
+#mm-home .scroll-link span{position:relative;height:46px;width:1px;background:#c7c9c6;overflow:hidden}
+#mm-home .scroll-link span:after{content:"";display:block;position:absolute;width:1px;height:22px;top:0;left:0;background:#111;animation:mm-slideDown 2.9s ease-in-out infinite}
+#mm-home [lang=en] .headline{font-size:clamp(32px,4.55vw,74.72px);letter-spacing:-.055em;line-height:1.11}
+#mm-home [lang=en] .hero-lead{letter-spacing:0;line-height:1.75;max-width:27em}
+@keyframes mm-appear{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:none}}
+@keyframes mm-highlight{from{transform:scaleX(0)}to{transform:none}}
+@keyframes mm-slideDown{from{transform:translateY(-100%)}80%,to{transform:translateY(230%)}}
+@media(min-width:1080px){#mm-home [lang=ja] .hero-lead span{display:block}}
+@media(max-width:1079px){
+ #mm-home .hero-layout{min-height:auto;padding-top:46px}
+ #mm-home .hero-art{width:103%;margin-left:0}
+ #mm-home .hero-lead{max-width:23em;line-height:1.89}
+ #mm-home .hero-foot{margin:30px 0 44px}
+}
+@media(max-width:720px){
+ #mm-home .hero-layout{display:flex;flex-direction:column;align-items:stretch;padding-top:clamp(18px,5.4vw,30px)}
+ #mm-home .hero-copy{padding:0}
+ #mm-home .hero-signature{font-size:14.88px;margin-bottom:15px;gap:12px}
+ #mm-home .mini-rule{width:30px;height:2px}
+ #mm-home .headline{font-size:clamp(33.6px,9.42vw,54.4px);line-height:1.36}
+ #mm-home [lang=en] .headline{font-size:clamp(32px,9.4vw,56px)}
+ #mm-home .hero-lead{margin-top:17px;line-height:1.77;max-width:28em;letter-spacing:.012em}
+ #mm-home .hero-art{width:min(100%,440px);margin:12px auto 0}
+ #mm-home .hero-foot{margin:10px 0 25px;padding:0}
+ #mm-home .scroll-link{display:none}
+ #mm-home .scene-controls{gap:clamp(12px,3.5vw,21px)}
+ #mm-home .scene-controls button{font-size:14px;letter-spacing:0}
+ #mm-home .jump{width:24px}#mm-home .playback{width:40px}#mm-home .scene-controls .playback{min-height:40px}
+ #mm-home [lang=en] .scene-controls{gap:11px}
+}
+@media(max-width:374px){
+ #mm-home .scene-controls{gap:11px}
+ #mm-home [lang=en] .scene-controls{gap:8px}
+ #mm-home [lang=en] .scene-controls button{font-size:13.12px}
+ #mm-home [lang=en] .jump{display:none}
+}
+
+@media(min-width:376px) and (max-width:720px){#mm-home [lang=ja] .motion-hero[data-scene="3"] .scene[aria-hidden=false] .hero-lead span{display:block}}
+
+#mm-home{margin-left:var(--mm-shift,0)}
+#mm-home .site-page{position:relative;isolation:isolate;letter-spacing:inherit;line-height:inherit}
+#mm-home .site-page [id]{scroll-margin-top:var(--header)}
+#mm-home .site-page[lang=en] .headline{letter-spacing:-.055em}
+#mm-home .site-header .brand-mark{width:auto}
+#mm-home .site-header .brand-lockup,#mm-home .site-footer .brand-lockup{flex-direction:row}
+#mm-home .member-name,#mm-home .axis,#mm-home .member-title,#mm-home .member-org{min-width:0;overflow-wrap:anywhere}
+#mm-home .contact-grid{align-items:center}
+#mm-home .mm-form-link{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#fff;color:var(--ink);padding:18px 26px;font-size:16px;font-weight:600;line-height:1.6}
+#mm-home .mm-form-link span{font-size:24px;line-height:1;transition:transform .2s}
+#mm-home .mm-form-link:hover{background:#ffed48}
+#mm-home .mm-form-link:hover span{transform:translateX(5px)}
+#mm-home .join-link,#mm-home .mm-form-link{width:fit-content;max-width:100%}
+#mm-home .mm-form-link{width:min(100%,440px)}
+#mm-home .site-header{margin:0}
+#mm-home .hero-art canvas{max-width:none}
+#mm-home .menu-toggle[aria-expanded=true] svg{display:none}
+#mm-home .menu-toggle[aria-expanded=true]::after{content:"×";font:30px/1 Arial,sans-serif}
+@media(max-width:720px){
+ #mm-home .contact-grid{gap:28px}
+ #mm-home .hero-art{min-width:0}
+ #mm-home .mm-form-link{padding:18px 21px}
+ #mm-home .site-page[lang=en] .headline{font-size:clamp(27px,9.4vw,56px)}
+ #mm-home .scene-controls{max-width:100%}
+}
+@media(max-width:364px){
+ #mm-home .headline{font-size:9.5vw}
+ #mm-home .hero-foot{margin-top:18px}
+ #mm-home .scene-controls{gap:8px}
+ #mm-home .scene-controls button{font-size:13px}
+ #mm-home .scene-controls .playback{width:34px;min-height:34px}
+ #mm-home .hero-lead{font-size:15px}
+}
+
+</style>
+<div id="mm-home">
+<div class="site-page" lang="ja" id="mm-top"><a href="#mm-main" class="skip-link">本文へ移動</a><header class="site-header"><div class="header-inner section-shell"><a href="#mm-top" class="brand-lockup" aria-label="街々 トップ"><span class="wordmark" aria-hidden="true"><span>machi</span><span>machi</span></span><svg aria-hidden="true" class="brand-mark" width="54" height="64" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></a><div class="header-actions"><button type="button" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mm-main-nav"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button><nav id="mm-main-nav" class="main-nav" aria-label="メインナビゲーション"><a href="#mm-about">街々について</a><a href="#mm-business">事業内容</a><a href="#mm-members">メンバー</a><a href="#mm-company">会社概要</a><a href="#mm-join">参加する</a></nav><nav class="language-switch" aria-label="言語切り替え"><a href="?lang=ja" hrefLang="ja" lang="ja" aria-label="日本語" aria-current="page">JP</a><span aria-hidden="true">/</span><a href="?lang=en" hrefLang="en" lang="en" aria-label="English">EN</a></nav><a href="#mm-contact" class="nav-contact" aria-label="お問い合わせ"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg><span>お問い合わせ</span></a></div></div></header>
+<div role="main" id="mm-main">
+<section class="motion-hero" aria-labelledby="mm-hero-title" data-scene="0"><div class="section-shell hero-layout"><div class="hero-copy"><div class="hero-signature"><span aria-hidden="true" class="mini-rule"></span>株式会社 街々</div><h1 class="sr-only" id="mm-hero-title">街の余白を、続く商いに変える</h1><div class="scenes" aria-live="off"><div class="scene" aria-hidden="false"><p class="headline" aria-hidden="false"><span class="hero-line">まちを歩き、</span><span class="hero-line">強みと課題を</span><span class="hero-line"><em>見極める</em></span></p><p class="hero-lead"><span>地域の人に話を聞き、外からの視点を重ねて、</span><span>まちにあるもの、足りないものを探ります。</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="false"><span class="hero-line">一歩ずつ、</span><span class="hero-line">事業と空間を</span><span class="hero-line"><em>つくる</em></span></p><p class="hero-lead"><span>空き店舗や歩道で、小さく試すことから。</span><span>地域の人と、商いが続く仕組みをつくります。</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="false"><span class="hero-line">行政と民間、</span><span class="hero-line">街と街を</span><span class="hero-line"><em>つなぐ</em></span></p><p class="hero-lead"><span>ある街で得た経験を、別の街の挑戦に。</span><span>人や知恵を持ち寄り、互いの強みを生かします。</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="true"><span class="hero-line">街の余白を、</span><span class="hero-line"><em>続く商い</em>に</span><span class="hero-line">変える</span></p><p class="hero-lead"><span>街々は、地域の人と事業をつくり、</span><span>運営まで担うまちづくり会社です。</span></p></div></div></div><div class="hero-art" aria-hidden="true"><canvas width="900" height="680"></canvas></div><div class="hero-foot"><div class="scene-controls" role="group" aria-label="トップのコピーを切り替える"><button class="playback" type="button" aria-label="一時停止" title="一時停止"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg></button><button type="button" class="choice" aria-pressed="true">見極める</button><button type="button" class="choice" aria-pressed="false">つくる</button><button type="button" class="choice" aria-pressed="false">つなぐ</button><button type="button" class="choice" aria-pressed="false">街々</button><button type="button" class="jump" title="最後のコピーへスキップ" aria-label="最後のコピーへスキップ"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-skip-forward" aria-hidden="true"><path d="M21 4v16"></path><path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z"></path></svg></button></div><a href="#mm-about" class="scroll-link">SCROLL<span></span></a></div></div></section>
+
+<section id="mm-about" class="about paper" aria-labelledby="mm-about-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>ABOUT</span><span>街々について</span></div><div><h2 id="mm-about-title"><span>まちづくりを、</span><span>続けられる仕事に</span></h2><div class="about-text"><p>たとえば、通りを歩く人が少し腰を下ろせる場所。商いを始めたい人が、週末だけ店を開ける場所。街々は、歩道や空きビルに残された余白と、そこで何かを始めたい人をつなぎます。</p><p>地域の人や事業者が自ら稼ぐ力を持ち、その利益で日常の風景を少しずつ良くしていけるまちへ。私たちも事業の当事者として、その場所に関わり続けます。</p></div></div></div><div class="pledges"><article><h3 lang="en">Share the risk<span lang="ja">リスクを取ります</span></h3><p>事業の収支を一緒に考え、成果に責任を持ち、リスクを分かち合います。</p></article>
+<article><h3 lang="en">Do the work<span lang="ja">汗をかきます</span></h3><p>「これは私たちが担います」と役割を決め、企画から現場の運営まで手を動かします。</p></article>
+<article><h3 lang="en">Fill the gaps<span lang="ja">足りない部分を補います</span></h3><p>地域に必要な技術や人手を見極め、私たちの専門を超えるときは、仲間を呼びます。</p></article>
+</div></div></section>
+
+<section class="business section-shell section-space" id="mm-business" aria-labelledby="mm-business-title"><div class="split"><div class="section-label"><span>BUSINESS</span><span>事業内容</span></div><div><h2 id="mm-business-title">まちを支える、8つの軸</h2><div class="pm"><h3>プロジェクトマネジメント（PM）</h3><p>まちの全体像を捉え、予算と工程を組み、必要な人を集めます。事業の足場を固める「DEFENSE」と、新しい可能性を試す「OFFENSE」を、プロジェクトごとに組み合わせます。</p><p class="responsible">担当　大和田・佐藤</p></div></div></div><div class="practice"><div><h3><span lang="en">DEFENSE</span>足場を固める</h3><details class="axis"><summary>行政連携<span class="expand" aria-hidden="true"></span></summary><p>自治体と相談し、公共空間を使うための制度や予算、官民の役割分担を整理します。</p><p class="responsible">担当　伊藤・アサノ・佐藤</p></details>
+<details class="axis"><summary>建築の維持管理<span class="expand" aria-hidden="true"></span></summary><p>建物の状態を記録し、維持費や法令への適合を確かめ、中長期の修繕計画を立てます。</p><p class="responsible">担当　大和田</p></details>
+<details class="axis"><summary>場の運営<span class="expand" aria-hidden="true"></span></summary><p>施設や通りを日々使う人たちと、運営のルールや体制をつくり、次の担い手を育てます。</p><p class="responsible">担当　アサノ・佐藤</p></details>
+</div><div><h3><span lang="en">OFFENSE</span>可能性を開く</h3><details class="axis"><summary>商業<span class="expand" aria-hidden="true"></span></summary><p>新たに店を開く人と物件を探し、業態や収支を考え、開業後の運営にも関わります。</p><p class="responsible">担当　伊藤・大和田</p></details>
+<details class="axis"><summary>観光<span class="expand" aria-hidden="true"></span></summary><p>宿で出会う国内外の旅行者の声をもとに、まちを歩くツアーや滞在の過ごし方を企画します。</p><p class="responsible">担当　伊藤</p></details>
+<details class="axis"><summary>社会実験<span class="expand" aria-hidden="true"></span></summary><p>道路、公園、空き店舗の使い方を住民や事業者と試し、人の動きや声から効果を確かめます。</p><p class="responsible">担当　アサノ・佐藤</p></details>
+<details class="axis"><summary>建築の設計<span class="expand" aria-hidden="true"></span></summary><p>建物の改修から、屋台や移動できる什器の設計・製作まで、使い手と一緒に形にします。</p><p class="responsible">担当　アサノ・大和田</p></details>
+</div></div></section>
+
+<section class="cycle" aria-labelledby="mm-cycle-title"><div class="section-shell split"><div class="section-label"><span>REINVEST</span><span>地域への再投資</span></div><div><h2 id="mm-cycle-title">利益と経験を、次の挑戦へ</h2><p>行政からの受託事業や補助金で資金と信用を得て、1〜2年単位の資金計画を立てます。小さく試して手応えがあった取り組みは、商業や観光で収益を得ながら常設へ。得た利益とノウハウを、次の場所や新しい担い手に振り向けます。</p></div></div></section>
+
+<section class="members paper" id="mm-members" aria-labelledby="mm-team-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>TEAM</span><span>メンバー</span></div><h2 id="mm-team-title">街々の4人</h2></div><div class="roster"><details class="member" data-tone="ito"><summary><div class="member-title"><strong>タウンエディター</strong><span>代表取締役</span></div><div class="member-name">伊藤 篤史<span lang="en">Atsushi Ito</span></div><span class="member-org">合同会社La Union 代表社員</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>プロフィール</h3><p>良品計画で店舗運営と新店の立ち上げを経験し、自転車で4大陸71か国、約7万3千kmを走る。2020年に福島市へ戻り、福島駅東口で4つの宿を営む。</p><h3>街々での役割</h3><p>創業する人と物件を選び、事業収支を組み立てる。旅人の声を生かしたツアーの企画や、少人数でも続けられる運営の仕組みを担う。</p></div><div><h3>主な実績</h3><ul><li><span>2019</span>良品計画 初の産学共同型店舗を責任者として開業</li><li><span>2021–</span>福島駅東口でLa Unionほか宿4施設を開業・運営</li><li><span>2022–</span>福島県「まちなかリノベ塾」講師</li><li><span>2025</span>東北インバウンドサミット 登壇</li></ul></div></div></details>
+<details class="member" data-tone="asano"><summary><div class="member-title"><strong>タウンファブリケーター</strong><span>取締役</span></div><div class="member-name">アサノ コウタ<span lang="en">Cohta Asano</span></div><span class="member-org">BHIS・Aorless 主宰</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>プロフィール</h3><p>福島を拠点に公共空間の設計と運営に取り組む。伊達市「やなピア」の空間を設計。福島駅前では沿道の事業者と「さんかくストリート」を運営する。芝浦工業大学など3大学で非常勤講師を務める。</p><h3>街々での役割</h3><p>通りや空き店舗の使い方を住民と試し、行政と制度や財源を整理する。人の動きや声を設計に生かし、デジタル加工で什器や空間を形にする。</p></div><div><h3>主な実績</h3><ul><li><span>2011–</span>プロジェクトFUKUSHIMA!「福島大風呂敷」制作</li><li><span>2021</span>伊達市「やなピア」空間設計（公募で最優秀提案）</li><li><span>2024–</span>吾妻通り「さんかくストリート」社会実験・運営</li><li><span>2026</span>ふくしまデジタルイノベーションアワード 優秀賞</li></ul></div></div></details>
+<details class="member" data-tone="owada"><summary><div class="member-title"><strong>タウンアーキテクト</strong><span>取締役</span></div><div class="member-name">大和田 栄一郎<span lang="en">Eiichiro Owada</span></div><span class="member-org">Soi architects 共同主宰</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>プロフィール</h3><p>福島市の信夫山を拠点に、建築と公共空間の企画・設計・運営を手がける一級建築士。東京・新川のMEISHOビルで改修設計と5年間の運営管理を担う。野外保育や子ども食堂の運営にも関わる。</p><h3>街々での役割</h3><p>予算や工程を組み、専門家のチームを編成する。建物の修繕計画や改修設計、屋台・可動什器の製作から、開業後の事業運営まで関わる。</p></div><div><h3>主な実績</h3><ul><li><span>2018–</span>東京・新川「MEISHOビル」改修設計と5年間の運営</li><li><span>2022–</span>福島市・県庁通り 文化堂ビル、ノノトリビルの改修</li><li><span>2025</span>横浜・青葉台 東急の屋上庭園 デザイン監修・遊具設計</li><li><span>2026–</span>川根本町 廃校活用「だいいち広場ぐるっと」設計・監修</li></ul></div></div></details>
+<details class="member" data-tone="sato"><summary><div class="member-title"><strong>タウンディレクター</strong><span>取締役</span></div><div class="member-name">佐藤 洸<span lang="en">Ko Sato</span></div><span class="member-org">ランドブレイン株式会社</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>プロフィール</h3><p>福島をはじめ全国の自治体で、10年以上にわたって都市計画に携わる。福島市の歩いて楽しめるまちづくり、三島市やさいたま市岩槻区のリノベーションまちづくりで、計画策定から創業支援までを手がける。</p><h3>街々での役割</h3><p>行政の政策と地域の事業をつなぐ。公共空間を使うための制度や財源を整理し、社会実験の検証を経て、地域の人が自ら運営できる体制を整える。</p></div><div><h3>主な実績</h3><ul><li><span>2021–</span>三島市 まちなかリノベーション推進計画・事業創出</li><li><span>2023–</span>さいたま市岩槻区 リノベーションまちづくり・創業支援</li><li><span>2025–</span>福島市 ウォーカブルなまちづくり・道路空間の社会実験</li><li><span>2025–</span>川根本町 廃校活用・地域プラットフォーム構築</li></ul></div></div></details>
+</div><p class="caption">実績には、各メンバーが所属企業や個人で手がけた仕事を含みます。</p></div></section>
+
+<section id="mm-company" class="company section-shell section-space split" aria-label="会社概要"><div><div class="section-label"><span>COMPANY</span><span>会社概要</span></div><svg aria-hidden="true" class="company-mark" width="92" height="110" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></div><dl><div><dt>会社名</dt><dd>株式会社 街々（まちまち）</dd></div><div><dt>設立</dt><dd>2026年</dd></div><div><dt>代表取締役</dt><dd>伊藤 篤史</dd></div><div><dt>所在地</dt><dd>〒960-8041　福島県福島市大町1-12</dd></div><div><dt>事業内容</dt><dd>まちづくりのプロジェクトマネジメント、商業・観光によるまちづくり、社会実験の企画・運営、行政連携・予算確保支援、建築の設計・維持管理、場の運営</dd></div></dl></section>
+
+<section class="join paper" id="mm-join" aria-labelledby="mm-join-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>JOIN US</span><span>参加する</span></div><h2 id="mm-join-title"><span>街々と一緒に、</span><span>まちに関わる</span></h2></div><div class="join-body"><article><h3>協業パートナー</h3><p>各地のまちづくりに、それぞれの専門を生かして参加する企業を全国から募集しています。交通、不動産、建設、飲食、観光、農業、医療・福祉、教育、防災、金融、デザインなど、分野は問いません。まずは互いの強みを持ち寄り、その街で何ができるか話しましょう。</p><a class="join-link" href="contact.html">協業について相談する</a><p>法人としての協賛・出資についても、個別にご相談いただけます。</p><a class="join-link" href="contact.html">協賛・出資について相談する</a></article>
+<article><h3>街々サポーター会員</h3><p>年に一度、メンバーが現場での成果や課題を報告し、参加者と話し合う「まちまち会議」を開きます。全会員をご招待し、一般の参加者も募集します。</p><dl class="levels"><div><dt>一口サポーター<span>年 3,000円</span></dt><dd>まちまち会議へのご招待と、年1回の活動報告書。</dd></div><div><dt>応援サポーター<span>年 10,000円</span></dt><dd>一口サポーターの内容に加え、まちづくりの現場ツアーに順次ご案内します。</dd></div><div><dt>推進サポーター<span>年 50,000円</span></dt><dd>応援サポーターの内容に加え、ご希望の方は地域の皆さんとのリサーチトリップに同行できます。</dd></div></dl><a class="join-link" href="contact.html">サポーター入会を申し込む</a></article>
+</div></div></section>
+
+<section class="contact section-space" id="mm-contact" aria-labelledby="mm-contact-title"><div class="section-shell contact-grid"><div class="contact-intro"><div class="section-label"><span>CONTACT</span><span>お問い合わせ</span></div><h2 id="mm-contact-title"><span>地域の課題と可能性を、</span><span>お聞かせください</span></h2><p>使い道を探している建物のこと。通りで試したいこと。まだ構想の段階でも、その時点から一緒に考えます。協業やサポーターのお申し込みも、こちらからお送りください。</p></div><a class="mm-form-link" href="contact.html">お問い合わせフォームへ<span aria-hidden="true">→</span></a></div></section>
+</div><footer class="site-footer section-shell"><a href="#mm-top" class="brand-lockup" aria-label="街々 トップ"><span class="wordmark" aria-hidden="true"><span>machi</span><span>machi</span></span><svg aria-hidden="true" class="brand-mark" width="54" height="64" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></a><p>© 2026 machimachi Inc.</p><a href="#mm-top" class="back-top">BACK TO TOP</a></footer>
+</div>
+<template id="mm-alt"><div class="site-page" lang="en" id="mm-top"><a href="#mm-main" class="skip-link">Skip to content</a><header class="site-header"><div class="header-inner section-shell"><a href="#mm-top" class="brand-lockup" aria-label="machimachi home"><span class="wordmark" aria-hidden="true"><span>machi</span><span>machi</span></span><svg aria-hidden="true" class="brand-mark" width="54" height="64" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></a><div class="header-actions"><button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mm-main-nav"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button><nav id="mm-main-nav" class="main-nav" aria-label="Main navigation"><a href="#mm-about">About</a><a href="#mm-business">Work</a><a href="#mm-members">Team</a><a href="#mm-company">Company</a><a href="#mm-join">Get involved</a></nav><nav class="language-switch" aria-label="Language"><a href="?lang=ja" hrefLang="ja" lang="ja" aria-label="日本語">JP</a><span aria-hidden="true">/</span><a href="?lang=en" hrefLang="en" lang="en" aria-label="English" aria-current="page">EN</a></nav><a href="#mm-contact" class="nav-contact" aria-label="Contact"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg><span>Contact</span></a></div></div></header>
+<div role="main" id="mm-main">
+<section class="motion-hero" aria-labelledby="mm-hero-title" data-scene="0"><div class="section-shell hero-layout"><div class="hero-copy"><div class="hero-signature"><span aria-hidden="true" class="mini-rule"></span>machimachi Inc.</div><h1 class="sr-only" id="mm-hero-title">Turn unused spaces into lasting business.</h1><div class="scenes" aria-live="off"><div class="scene" aria-hidden="false"><p class="headline" aria-hidden="false"><span class="hero-line">Walk the town. </span><span class="hero-line"><em>Listen</em> to </span><span class="hero-line">its people. </span></p><p class="hero-lead"><span>We bring an outside perspective to local conversations to understand the town’s strengths and what’s missing.</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="false"><span class="hero-line"><em>Build</em> a place. </span><span class="hero-line">Grow a </span><span class="hero-line">business. </span></p><p class="hero-lead"><span>A vacant shop or a stretch of sidewalk is a place to test an idea with the people who will make it work.</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="false"><span class="hero-line"><em>Connect</em> </span><span class="hero-line">people across </span><span class="hero-line">towns. </span></p><p class="hero-lead"><span>We bring public and private partners together so that experience gained in one town can help another.</span></p></div><div class="scene" aria-hidden="true"><p class="headline" aria-hidden="true"><span class="hero-line">Turn unused </span><span class="hero-line">spaces into </span><span class="hero-line"><em>lasting</em> business. </span></p><p class="hero-lead"><span>We’re machimachi, a team that builds and runs businesses alongside the people who live and work here.</span></p></div></div></div><div class="hero-art" aria-hidden="true"><canvas width="900" height="680"></canvas></div><div class="hero-foot"><div class="scene-controls" role="group" aria-label="Opening messages"><button class="playback" type="button" aria-label="Pause" title="Pause"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg></button><button type="button" class="choice" aria-pressed="true">Listen</button><button type="button" class="choice" aria-pressed="false">Build</button><button type="button" class="choice" aria-pressed="false">Connect</button><button type="button" class="choice" aria-pressed="false">machimachi</button><button type="button" class="jump" title="Skip to the last message" aria-label="Skip to the last message"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-skip-forward" aria-hidden="true"><path d="M21 4v16"></path><path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z"></path></svg></button></div><a href="#mm-about" class="scroll-link">SCROLL<span></span></a></div></div></section>
+
+<section id="mm-about" class="about paper" aria-labelledby="mm-about-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>ABOUT</span><span>About us</span></div><div><h2 id="mm-about-title"><span>Make town building</span><span>a lasting livelihood.</span></h2><div class="about-text"><p>A place to sit for a few minutes on a busy street. A shop someone can open just on weekends. We connect people who want to try something new with overlooked corners of their town, from sidewalks to vacant buildings.</p><p>We want local people and businesses to be able to earn a living and put some of those earnings back into their streets. We take a stake in the work and stay involved as it grows.</p></div></div></div><div class="pledges"><article><h3 lang="en">Share the risk</h3><p>We work through the finances together, take responsibility for results and share the risks.</p></article>
+<article><h3 lang="en">Do the work</h3><p>We agree on the work we’ll take on, then follow through from planning to daily operations.</p></article>
+<article><h3 lang="en">Fill the gaps</h3><p>We identify the skills and people a town needs and bring in trusted partners when a project calls for other expertise.</p></article>
+</div></div></section>
+
+<section class="business section-shell section-space" id="mm-business" aria-labelledby="mm-business-title"><div class="split"><div class="section-label"><span>BUSINESS</span><span>Our work</span></div><div><h2 id="mm-business-title">Eight areas of practice.</h2><div class="pm"><h3>Project management</h3><p>We map out the project, set budgets and schedules, and bring the right people together. Our project managers balance DEFENSE, keeping the town’s existing spaces in use, with OFFENSE, testing new ideas and turning them into businesses.</p><p class="responsible">Team　Owada, Sato</p></div></div></div><div class="practice"><div><h3><span lang="en">DEFENSE</span>Care for what’s here</h3><details class="axis"><summary>Local government<span class="expand" aria-hidden="true"></span></summary><p>We work with municipalities to secure funding, identify rules for using public spaces and agree on responsibilities.</p><p class="responsible">Team　Ito, Asano, Sato</p></details>
+<details class="axis"><summary>Building maintenance<span class="expand" aria-hidden="true"></span></summary><p>We document building conditions, review costs and compliance, and plan repairs over the medium and long term.</p><p class="responsible">Team　Owada</p></details>
+<details class="axis"><summary>Place management<span class="expand" aria-hidden="true"></span></summary><p>We work with the people who use a street or facility to run it day to day and train future managers.</p><p class="responsible">Team　Asano, Sato</p></details>
+</div><div><h3><span lang="en">OFFENSE</span>Try something new</h3><details class="axis"><summary>Commerce<span class="expand" aria-hidden="true"></span></summary><p>We help new shop owners find premises, develop a business model, plan finances and run the business after opening.</p><p class="responsible">Team　Ito, Owada</p></details>
+<details class="axis"><summary>Tourism<span class="expand" aria-hidden="true"></span></summary><p>Conversations with domestic and international guests at local inns inspire walking tours and experiences around town.</p><p class="responsible">Team　Ito</p></details>
+<details class="axis"><summary>Public space trials<span class="expand" aria-hidden="true"></span></summary><p>We test new uses for streets, parks and vacant shops with residents and businesses, observing how people respond.</p><p class="responsible">Team　Asano, Sato</p></details>
+<details class="axis"><summary>Architectural design<span class="expand" aria-hidden="true"></span></summary><p>We renovate buildings and design and make market stalls and mobile furniture with the people who use them.</p><p class="responsible">Team　Asano, Owada</p></details>
+</div></div></section>
+
+<section class="cycle" aria-labelledby="mm-cycle-title"><div class="section-shell split"><div class="section-label"><span>REINVEST</span><span>Reinvestment</span></div><div><h2 id="mm-cycle-title">Reinvest what we earn and learn.</h2><p>Public commissions and grants help us build trust and put together a one- to two-year funding plan. We run small trials, then grow the most promising ideas into permanent operations supported by commerce and tourism. We reinvest the proceeds and share our experience with the next group of local entrepreneurs.</p></div></div></section>
+
+<section class="members paper" id="mm-members" aria-labelledby="mm-team-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>TEAM</span></div><h2 id="mm-team-title">The four of us.</h2></div><div class="roster"><details class="member" data-tone="ito"><summary><div class="member-title"><strong>Town Editor</strong><span>Representative Director</span></div><div class="member-name">Atsushi Ito<span lang="ja">伊藤 篤史</span></div><span class="member-org">Representative, La Union</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>Profile</h3><p>After opening and managing stores for Ryohin Keikaku, Atsushi cycled 73,000 km through 71 countries across four continents. He returned to Fukushima in 2020 and runs four inns near the station’s east exit.</p><h3>At machimachi</h3><p>Atsushi helps new owners choose premises and plan finances. He develops tours around visitors’ interests and designs operations that small teams can sustain.</p></div><div><h3>Selected work</h3><ul><li><span>2019</span>Opened Ryohin Keikaku’s first university partnership store</li><li><span>2021–</span>Opened and runs four inns including La Union</li><li><span>2022–</span>Instructor, Fukushima urban renovation program</li><li><span>2025</span>Speaker, Tohoku Inbound Summit</li></ul></div></div></details>
+<details class="member" data-tone="asano"><summary><div class="member-title"><strong>Town Fabricator</strong><span>Board Member</span></div><div class="member-name">Cohta Asano<span lang="ja">アサノ コウタ</span></div><span class="member-org">Founder, BHIS and Aorless</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>Profile</h3><p>Cohta designs and manages public spaces in Fukushima. He designed Yanapia in Date and runs Sankaku Street with local businesses. He teaches part-time at three universities including Shibaura Institute of Technology.</p><h3>At machimachi</h3><p>Cohta tests ideas with residents, works with local officials on funding and turns street observations into spaces and furniture through digital fabrication.</p></div><div><h3>Selected work</h3><ul><li><span>2011–</span>Production of Fukushima O-Furoshiki, Project FUKUSHIMA!</li><li><span>2021</span>Winning spatial design for Yanapia, Date</li><li><span>2024–</span>Sankaku Street public space trials and operations, Azuma Street</li><li><span>2026</span>Excellence Award, Fukushima Digital Innovation Award</li></ul></div></div></details>
+<details class="member" data-tone="owada"><summary><div class="member-title"><strong>Town Architect</strong><span>Board Member</span></div><div class="member-name">Eiichiro Owada<span lang="ja">大和田 栄一郎</span></div><span class="member-org">Co-principal, Soi architects</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>Profile</h3><p>A licensed first-class architect based on Mount Shinobu in Fukushima, Eiichiro renovated and managed Tokyo’s MEISHO Building for five years. He is also involved in outdoor childcare and a community kitchen for children.</p><h3>At machimachi</h3><p>Eiichiro brings specialist teams together, manages budgets and schedules, and works on building repairs, renovations, mobile furniture and operations after opening.</p></div><div><h3>Selected work</h3><ul><li><span>2018–</span>Renovation and five years of operation, MEISHO Building, Tokyo</li><li><span>2022–</span>Bunkado and Nonotori building renovations, Fukushima</li><li><span>2025</span>Rooftop garden and playground design for Tokyu, Yokohama</li><li><span>2026–</span>Adaptive reuse of a former school in Kawanehoncho</li></ul></div></div></details>
+<details class="member" data-tone="sato"><summary><div class="member-title"><strong>Town Director</strong><span>Board Member</span></div><div class="member-name">Ko Sato<span lang="ja">佐藤 洸</span></div><span class="member-org">Landbrains Co., Ltd.</span><span class="expand" aria-hidden="true"></span></summary><div class="member-detail"><div><h3>Profile</h3><p>Ko has more than a decade of experience in municipal planning across Japan, from walkable streets in Fukushima to renovation and business development in Mishima and Iwatsuki, Saitama.</p><h3>At machimachi</h3><p>Ko links public policy to projects on the ground. He organizes funding and public space trials and helps local teams build the capacity to run projects independently.</p></div><div><h3>Selected work</h3><ul><li><span>2021–</span>Town center renovation strategy and business development, Mishima</li><li><span>2023–</span>Renovation and start-up support, Iwatsuki</li><li><span>2025–</span>Walkability planning and street trials, Fukushima</li><li><span>2025–</span>School reuse and local partnership development, Kawanehoncho</li></ul></div></div></details>
+</div><p class="caption">Projects include work undertaken individually and through each member’s other organizations.</p></div></section>
+
+<section id="mm-company" class="company section-shell section-space split" aria-label="Company"><div><div class="section-label"><span>COMPANY</span></div><svg aria-hidden="true" class="company-mark" width="92" height="110" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></div><dl><div><dt>Name</dt><dd>machimachi Inc. (株式会社 街々)</dd></div><div><dt>Founded</dt><dd>2026</dd></div><div><dt>Representative Director</dt><dd>Atsushi Ito</dd></div><div><dt>Address</dt><dd>1-12 Omachi, Fukushima City, Fukushima 960-8041, Japan</dd></div><div><dt>Services</dt><dd>Town development and project management, commerce and tourism, public space trials, municipal partnerships and funding, building design and maintenance, and place management.</dd></div></dl></section>
+
+<section class="join paper" id="mm-join" aria-labelledby="mm-join-title"><div class="section-shell section-space"><div class="split"><div class="section-label"><span>JOIN US</span><span>Get involved</span></div><h2 id="mm-join-title"><span>Work with us</span><span>in your town.</span></h2></div><div class="join-body"><article><h3>Project partners</h3><p>We welcome companies across Japan to work with us on site. Partners may come from transport, property, construction, hospitality, farming, health, education, disaster preparedness, finance, design or other fields. Let’s talk about what your team can bring to a particular town.</p><a class="join-link" href="contact.html">Discuss a partnership</a><p>We also welcome inquiries about corporate sponsorship and investment.</p><a class="join-link" href="contact.html">Ask about sponsorship or investment</a></article>
+<article><h3>Individual supporters</h3><p>Once a year, our team shares results and challenges and opens the discussion to everyone in the room. All supporters are invited, and we also welcome members of the public.</p><dl class="levels"><div><dt>Friend<span>¥3,000 / year</span></dt><dd>An invitation to the machimachi meeting and a copy of our annual activity report.</dd></div><div><dt>Supporter<span>¥10,000 / year</span></dt><dd>All Friend benefits, plus invitations to visit our project sites as tours become available.</dd></div><div><dt>Advocate<span>¥50,000 / year</span></dt><dd>All Supporter benefits, plus the option to join a research trip with local partners.</dd></div></dl><a class="join-link" href="contact.html">Apply to become a supporter</a></article>
+</div></div></section>
+
+<section class="contact section-space" id="mm-contact" aria-labelledby="mm-contact-title"><div class="section-shell contact-grid"><div class="contact-intro"><div class="section-label"><span>CONTACT</span></div><h2 id="mm-contact-title"><span>Tell us about</span><span>your town.</span></h2><p>An empty building, a street you’d like to use differently or an idea still taking shape. Let’s talk about the possibilities. You can also use this form for partnerships and supporter applications.</p></div><a class="mm-form-link" href="contact.html">Open contact form<span aria-hidden="true">→</span></a></div></section>
+</div><footer class="site-footer section-shell"><a href="#mm-top" class="brand-lockup" aria-label="machimachi home"><span class="wordmark" aria-hidden="true"><span>machi</span><span>machi</span></span><svg aria-hidden="true" class="brand-mark" width="54" height="64" xmlns="http://www.w3.org/2000/svg" viewBox="55 21 46 55" fill="#000000"><path d="M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043"/><path d="M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"/></svg></a><p>© 2026 machimachi Inc.</p><a href="#mm-top" class="back-top">BACK TO TOP</a></footer>
+</div></template>
+</div>
+<script>
+(() => {
+
+  var width = 1800;
+  var fps = 30;
+  var duration = 16;
+  var ink = "#18201f";
+  var paper = "#ffffff";
+  var teal = "#43bda9";
+  var red = "#8b2825";
+  var gold = "#ffe335";
+  var blue = "#004966";
+  var emblemPaths = ["M69.6962,29.0043 L56.2412,42.4593 L56.2412,44.6453 L69.6962,31.1893 L69.6962,29.0043", "M63.9193,43.3513 L74.6093,32.6613 L74.6093,36.8603 L69.0103,42.4593 L69.0103,44.6453 L74.6093,39.0453 L74.6093,43.2453 L69.0103,48.8443 L69.0103,51.0293 L74.6093,45.4303 L74.6093,49.6303 L69.0103,55.2293 L69.0103,57.4143 L82.4653,43.9593 L82.4653,41.7733 L76.5103,47.7283 L76.5103,43.5293 L82.4653,37.5743 L82.4653,35.3893 L76.5103,41.3433 L76.5103,37.1443 L82.2653,31.3903 L93.6873,31.3903 L93.6873,54.2053 L76.2043,54.2053 L63.9193,66.4903 L63.9193,43.3513 M82.2653,25.0053 L99.6643,25.0053 L99.6643,23.1043 L81.9813,23.1043 L76.5103,28.5743 L76.5103,22.1893 L74.6093,24.0903 L74.6093,30.4753 L56.2413,48.8443 L56.2413,51.0293 L62.0183,45.2523 L62.0183,68.8763 L63.7183,68.8763 L76.4883,56.1063 L91.5013,56.1063 L80.8523,66.7553 L76.0033,61.9063 L76.0033,64.2413 L85.9303,74.1683 L88.2613,74.1643 L81.9453,67.8483 L95.5883,54.2053 L95.5883,31.3903 L99.6643,31.3903 L99.6643,29.4893 L81.9813,29.4893 L76.5103,34.9593 L76.5103,30.7593 L82.2653,25.0053"];
+  var tones = [red, teal, "#fff200", blue];
+  var xy = (x, y, z = 0) => [450 + x - y, 161 + 0.55 * (x + y) - z];
+  var f = (v) => Math.round(v * 100) / 100;
+  var coord = (p) => p.map(f).join(",");
+  var smooth = (t) => t * t * (3 - 2 * t);
+  var cap = (x) => Math.min(1, Math.max(0, x));
+  var pi = Math.PI;
+  var { sin, cos } = Math;
+  function scene(time, painter) {
+    const { begin, end, mark, translate, scale } = painter;
+    const at = (start, d = 1) => smooth(cap((time - start) / d));
+    function path(d, fill = "none", weight = 2.2, stroke = ink) {
+      painter.path(d, fill, weight, stroke);
+    }
+    function line(points, w = 2, fill = "none", closed = false, color = ink, t = -10, duration2 = 0.55) {
+      if (time <= t) return;
+      const k = at(t, duration2);
+      let length = 0;
+      if (k < 1) {
+        for (let i = 1; i < points.length + (closed ? 1 : 0); i++) {
+          const a = points[i - 1], b = points[i % points.length];
+          length += Math.hypot(a[0] - b[0], a[1] - b[1]);
+        }
+      }
+      painter.line(points, w, fill, closed, color, k, length);
+    }
+    const wire = (points, w = 2, t = -1, d = 0.5, c = ink) => line(points.map((p) => xy(...p)), w, "none", false, c, t, d);
+    const poly = (pts, fill = paper, w = 2, t = -1, d = 0.5, col = ink) => line(pts.map((p) => xy(...p)), w, fill, true, col, t, d);
+    function ellipse(x, y, rx, ry, fill = ink, w = 1.5, c = ink) {
+      painter.ellipse(x, y, rx, ry, fill, w, c);
+    }
+    const dot = (x, y, r, c = ink, w = 1.5) => ellipse(x, y, r, r, c, w);
+    function box(x, y, z, a, b, h, t, top = paper, l = paper, r = paper, w = 2) {
+      poly([[x, y + b, z], [x + a, y + b, z], [x + a, y + b, z + h], [x, y + b, z + h]], l, w, t, 0.8);
+      poly([[x + a, y + b, z], [x + a, y, z], [x + a, y, z + h], [x + a, y + b, z + h]], r, w, t + 0.05, 0.8);
+      poly([[x, y + b, z + h], [x, y, z + h], [x + a, y, z + h], [x + a, y + b, z + h]], top, w, t + 0.27, 0.65);
+    }
+    const rect = (x, y, a, b, t, c, w = 1.5) => poly([[x, y, 0], [x + a, y, 0], [x + a, y + b, 0], [x, y + b, 0]], c, w, t);
+    function ground() {
+      for (const [i, j] of [[0, 0], [1, 0], [0, 1], [1, 1]]) {
+        const u = i ? 270 : 202, v = j ? 270 : 202, a = i ? 1 : -1, b = j ? 1 : -1;
+        wire([[u, v], [u + a * 9, v], [u + a * 202, v]], 2.6, 0.03 * (i + j), 1.06);
+        wire([[u, v], [u, v + b * 206]], 2.6, 0.055 * (i + j), 1.22);
+        wire([[u + a * 208, v + b * 5], [u + a * 4, v + b * 5], [u + a * 4, v + b * 204]], 1.25, 0.5 + 0.1 * i, 0.96);
+        for (let k = 0; k < 7; k++) {
+          const h = k * 8 + 6;
+          rect(i ? 278 : 183, 202 + h, 11, 3, 0.48 + k * 0.059, ink, 0.7);
+          rect(202 + h, j ? 278 : 183, 3, 11, 0.53 + k * 0.06, ink, 0.7);
+        }
+        for (let k = 0; k < 6; k++) {
+          const m = 29 + k * 31;
+          wire([[u + a * m, 236], [u + a * (m + 15), 236]], 1.6, 0.21 + 0.08 * k, 0.33);
+          wire([[236, v + b * m], [236, v + b * (m + 15)]], 1.6, 0.31 + 0.08 * k, 0.33);
+        }
+      }
+      for (let i = 0; i < 3; i++) {
+        wire([[44 + i * 20, 381], [44 + i * 20, 414]], 1.25, 0.9 + i * 0.1);
+        wire([[355 + i * 20, 40 - i * 12], [420 + i * 8, 40 - i * 12]], 1.3, 0.9 + i * 0.1);
+      }
+      const ridges = [
+        [[-8, 95], [53, 72], [77, 76], [129, 45], [170, 48], [234, 14], [276, 12], [311, -9], [370, 9], [436, -24], [470, -22], [530, 3], [553, -2], [613, 28], [662, 16], [741, 54], [770, 54], [833, 83], [863, 80], [934, 111]],
+        [[64, 103], [137, 70], [165, 74], [221, 51], [280, 64], [326, 42], [365, 44], [428, 17], [490, 33], [554, 26], [608, 58], [653, 40], [713, 62], [739, 61], [825, 112]]
+      ];
+      ridges.forEach((r, i) => line(r, 2.1 - i * 0.35, "none", false, ink, 1.04 + i * 0.38, 1.53));
+      for (let i = 0; i < 3; i++) {
+        const x = 715 + i * 36 + at(1, 9) * 54, y = 14 - sin(i * 2) * 15;
+        const wing = 3.6 + sin(time * 4 + i) * 3;
+        line([[x, y - wing], [x + 9, y], [x + 18, y - wing]], 2.6, "none", false, ink, 1.84 + 0.15 * i, 0.35);
+      }
+    }
+    function railings(y) {
+      wire([[438, y, 10], [542, y, 10]], 2.3, 1.65, 0.58);
+      for (let i = 0; i < 7; i++) wire([[438 + i * 17, y, 10], [438 + i * 17, y]], 1.8, 1.78 + i * 0.08, 0.36);
+    }
+    function river() {
+      const bank = (y, k = 0) => [440 + 23 * sin((y - 84) / 84) + k, y];
+      const side = (k) => Array.from({ length: 51 }, (_, i) => bank(-69 + i * 10.6, k));
+      const left = side(0), right = side(69);
+      for (const [i, edge] of [left, right].entries()) {
+        wire(edge, 2.3, 0.61 + i * 0.25, 1.51);
+        wire(side(i ? 75 : -6), 1.35, 0.92 + i * 0.16, 1.45);
+      }
+      for (let i = 0; i < 14; i++) {
+        const v = -48 + i * 35 + sin(i * 2 + time * 1.5) * 5;
+        const u = 17 + i * 41 % 35;
+        wire([bank(v, u), bank(v + 13, u)], 1.9, 1.32 + i * 0.09, 0.4);
+        if (i % 3 === 0) wire([bank(v + 1, u + 8), bank(v + 7, u + 8)], 1.6, 1.78 + i * 0.06, 0.27);
+      }
+      poly([[404, 202], [553, 202], [553, 270], [404, 270]], paper, 0, 0.76);
+      for (const y of [202, 270]) {
+        wire([[405, y], [567, y]], 2.6, 1.3, 0.77);
+        if (y === 202) railings(y);
+      }
+      for (const u of [427, 458, 489, 520, 551]) wire([[u, 236], [u + 15, 236]], 1.6, 1.4, 0.33);
+      for (let i = 0; i < 2; i++) wire([[535, 155 - 13 * i], [561, 155 - 13 * i]], 1.4, 1.5, 0.48);
+      tree(543, 167, 0.97, 2.17, 1);
+      tree(556, 196, 0.72, 2.41, 2);
+      tree(555, 293, 0.88, 2.51, 0);
+      tree(550, 343, 0.65, 2.72, 3);
+    }
+    function rail() {
+      const start = 1.21;
+      for (const u of [-152, -141, -123, -112]) {
+        wire([[u, -66], [u, 408]], 2, start + (u + 152) * 0.012, 1.3);
+      }
+      for (let i = 0; i < 21; i++) {
+        const y = -44 + i * 21;
+        wire([[-141, y], [-123, y]], 1.8, start + 0.3 + 0.05 * i, 0.24);
+      }
+      if (time < 3.63) return;
+      const q = cap((time - 3.63) / 6.4);
+      const v = -55 + q * 319;
+      begin(at(3.63, 0.75) * (1 - at(9.3, 0.7)));
+      for (let i = 0; i < 2; i++) {
+        const x = -144, y = v + 67 * i;
+        box(x, y, 3, 24, 63, 23, -5, paper, paper, paper, 2.3);
+        poly([[x + 24, y + 2, 7], [x + 24, y + 62, 7], [x + 24, y + 62, 10], [x + 24, y + 2, 10]], ink, 0);
+        for (let j = 0; j < 4; j++) {
+          const b = y + 4 + j * 14.5;
+          poly([[x + 24, b, 14], [x + 24, b + 10, 14], [x + 24, b + 10, 21], [x + 24, b, 21]], paper, 1.6);
+        }
+        poly([[x + 3, y + 63, 14], [x + 20, y + 63, 14], [x + 20, y + 63, 22], [x + 3, y + 63, 22]], paper, 1.6);
+        for (const u of [x + 4, x + 19]) dot(...xy(u, y + 63, 8), 2.5, paper, 1);
+      }
+      end();
+    }
+    function outerBlocks() {
+      wire([[-88, -28], [-88, 185], [-22, 185], [-22, 20]], 1.9, 1.3, 1.28);
+      wire([[-87, 22], [400, 22]], 1.6, 0.9, 1.38);
+      wire([[-86, -12], [398, -12]], 1.8, 1.35, 1.1);
+      wire([[202, -98], [202, 0]], 2.4, 1.1, 0.68);
+      wire([[270, -98], [270, 0]], 2.4, 1.2, 0.68);
+      wire([[236, -7], [236, -30]], 1.8, 1.27, 0.53);
+      wire([[236, -46], [236, -65]], 1.8, 1.48, 0.53);
+      for (const v of [202, 270]) wire([[0, v], [-111, v]], 2.4, 1.09, 0.81);
+      for (let i = 0; i < 3; i++) wire([[-10 - 32 * i, 236], [-26 - 32 * i, 236]], 1.6, 1.34 + i * 0.09, 0.32);
+      building(-82, -28, 62, 51, 1, 1.45, 3);
+      tree(-67, 52, 0.83, 2.53, 1);
+      building(-78, 80, 59, 74, 2, 1.56, 4);
+      tree(-71, 182, 0.88, 2.5, 2);
+      tree(-32, 190, 0.61, 2.8, 1);
+      building(31, -97, 69, 60, 1, 1.16, 3);
+      building(128, -88, 61, 58, 2, 1.42, 4);
+      tree(285, -51, 0.8, 2.41, 1);
+      building(303, -86, 74, 52, 2, 1.58, 3);
+      tree(410, 14, 1.05, 2.65, 1);
+      wire([[-86, 280], [-86, 362], [-49, 362]], 1.7, 1.73, 0.68);
+      building(-69, 281, 61, 54, 1, 1.83, 4);
+      tree(-44, 354, 0.85, 2.71, 2);
+      tree(-67, 381, 0.64, 2.83, 1);
+    }
+    function forecourt() {
+      for (const y of [438, 469]) {
+        wire([[-8, y], [202, y]], 2, 1.48, 0.82);
+        wire([[270, y], [399, y]], 2, 1.6, 0.8);
+      }
+      for (const x of [202, 270]) {
+        wire([[x, 477], [x, 560]], 2.6, 1.54, 0.9);
+      }
+      for (let i = 0; i < 3; i++) wire([[236, 476 + 30 * i], [236, 491 + 30 * i]], 1.6, 1.66 + i * 0.05, 0.4);
+      building(24, 488, 76, 63, 1, 1.96, 3);
+      bench(33, 565, 6.56, teal);
+      person(51, 578, 7.02, red, 1, void 0, "sit");
+      person(100, 578, 7.3, blue, -1, [-13, 0, 1], "talk");
+      tree(126, 506, 0.88, 2.9, 1);
+      tree(161, 538, 0.95, 3.1, 0);
+      tree(196, 515, 0.68, 3.23);
+      building(296, 488, 65, 54, 1, 2.16, 4);
+      tree(388, 505, 1.17, 2.97, 2);
+      tree(414, 481, 0.77, 3.18, 1);
+      tree(269, 529, 0.74, 3.17, 1);
+      person(133, 431, 6.38, paper, -1, [-72, 0, 3.7], "bag", 0.83);
+      shopfront(303, 542, 54, 7.04, red);
+      person(299, 572, 6.3, blue, 1, [34, 0, 2.5], "", 0.86);
+    }
+    function awning(x, y, z, w, depth, axis, t, color) {
+      if (time < t) return;
+      const k = at(t, 0.8), reach = depth * k, drop = 8 * k;
+      const p = (u, v, h) => axis ? [x + v, y + u, h] : [x + u, y + v, h];
+      for (let i = 0; i < 7; i++) {
+        const a = i * w / 7, b = (i + 1) * w / 7, c = i % 2 ? paper : color;
+        poly([p(a, 0, z), p(b, 0, z), p(b, reach, z - drop), p(a, reach, z - drop)], c, 1.25);
+        poly([p(a, reach, z - drop), p(b, reach, z - drop), p(b, reach, z - drop - 6 * k), p(a, reach, z - drop - 6 * k)], c, 1.25);
+      }
+    }
+    function building(x, y, a, b, floors, t, kind = 0) {
+      if (time < t) return;
+      const h = floors * 32 + 9;
+      box(x, y, 0, a, b, h, t, paper, paper, paper, 2.9);
+      function elevation(side) {
+        const w = side ? b : a;
+        const p = (u, z) => side ? [x + a, y + u, z] : [x + u, y + b, z];
+        const pane = (l, r, lo, hi, c, t0) => poly([p(l, lo), p(l, hi), p(r, hi), p(r, lo)], c, 2.2, t0, 0.5);
+        const arch = (l, r, H, c, t0) => {
+          const R = (r - l) * 0.5;
+          const curve = Array.from({ length: 13 }, (_, i) => p(l + R - R * cos(i * pi / 12), H - R + R * sin(i * pi / 12)));
+          poly([p(l, 0), ...curve, p(r, 0)], c, 2.15, t0, 0.46);
+        };
+        const T = t + 0.52 + side * 0.15;
+        if (kind === 5 && side) {
+          workshop(x + a, y, b, T);
+          return;
+        }
+        if (w > 63) {
+          if (kind === 2 || kind === 4) {
+            for (let n = 0; n < 3; n++) arch(10 + n * (w - 20) * 0.36, 10 + (n * 0.36 + 0.28) * (w - 20), 27, paper, T + n * 0.08);
+          } else {
+            pane(9, w * 0.52, 7, 25, paper, T);
+            arch(0.62 * w, 0.62 * w + 18, 28, paper, T + 0.15);
+          }
+        } else {
+          arch(w * 0.5 - 9, w * 0.5 + 9, 26, paper, T);
+        }
+        for (let j = 1; j < floors; j++) {
+          const start = T + 0.15 + j * 0.12, z = 13 + j * 32;
+          if ((kind === 0 || kind === 1 || kind === 5) && !side || kind === 2 && side) {
+            pane(10, w - 10, z, z + 9, paper, start);
+          } else if (kind === 3 && !side) {
+            const q = Array.from({ length: 22 }, (_, i) => p(w / 2 + 11 * cos(2 * pi * i / 22), z + 6 + 11 * sin(2 * pi * i / 22)));
+            poly(q, paper, 2.2, start, 0.46);
+          } else {
+            const n = w > 68 ? 3 : 2;
+            for (let i = 0; i < n; i++) {
+              const u = w * (i + 1) / (n + 1);
+              if (kind === 1 && j % 2 === 0 && i === 0) continue;
+              pane(u - 5.8, u + 5.8, z - 1, z + 11, paper, start + i * 0.07);
+            }
+          }
+        }
+      }
+      elevation(0);
+      elevation(1);
+      if (kind === 3) {
+        const z = h + Math.min(30, a * 0.4);
+        poly([[x, y, h], [x, y + b, h], [x + a * 0.5, y + b, z], [x + a * 0.5, y, z]], paper, 2.65, t + 0.5);
+        poly([[x, y + b, h], [x + a * 0.5, y + b, z], [x + a, y + b, h]], paper, 2.55, t + 0.53);
+        poly([[x + a * 0.5 - 3, y - 4, z + 2], [x + a + 4, y - 4, h], [x + a + 4, y + b + 3, h], [x + a * 0.5 - 3, y + b + 3, z + 2]], paper, 2.5, t + 0.63);
+        wire([[x + a * 0.5 - 3, y - 4, z + 2], [x + a * 0.5 - 3, y + b + 3, z + 2]], 3.1, t + 0.73);
+      } else if (kind === 5 || kind === 2) {
+        box(x + 12, y + 11, h, Math.min(a * 0.4, 28), Math.min(b * 0.34, 24), 15, t + 0.68, paper, paper, paper, 2.15);
+        if (floors > 3) {
+          wire([[x + 18, y + 22, h + 15], [x + 18, y + 22, h + 46]], 2.1, t + 1);
+          const mast = [[x + 18, y + 22, h + 46], [x + 18, y + 6, h + 37], [x + 18, y + 22, h + 31]];
+          poly(mast, paper, 1.8, t + 1.16, 0.3);
+        }
+      }
+    }
+    function workshop(x, y, w, t) {
+      const p = (u, z, d = 0) => [x + d, y + u, z];
+      const panel = (a, b, lo, hi, c = paper, when = -1, lineWidth = 2.05, dep = 0) => poly([p(a, lo, dep), p(a, hi, dep), p(b, hi, dep), p(b, lo, dep)], c, lineWidth, when, 0.46);
+      for (let j = 0; j < 2; j++) {
+        for (let i = 0; i < 3; i++) panel(10 + 26 * i, 23 + 26 * i, 108 + 32 * j, 121 + 32 * j, paper, t + 0.23 + 0.085 * i);
+      }
+      const open = at(5.9, 0.96);
+      const rebuild = at(4.4, 0.97);
+      for (let i = 0; i < 3; i++) {
+        panel(10 + 26 * i - 3 * rebuild, 23 + 26 * i + 5 * rebuild, 79 - 9 * rebuild, 92 + 4 * rebuild, paper, t + 0.14 + i * 0.08);
+      }
+      if (rebuild < 1) {
+        begin(1 - rebuild);
+        panel(8, w - 8, 43, 55, paper, t + 0.19);
+        end();
+      }
+      panel(6, w - 6, 0, 34, paper, t);
+      if (rebuild > 0) {
+        begin(rebuild);
+        panel(6, w - 6, 36, 65, paper);
+        for (const u of [17, 62]) {
+          wire([p(u, 65), p(u, 59)], 1.65);
+          poly([p(u - 5, 54), p(u + 5, 54), p(u + 2, 59), p(u - 2, 59)], gold, 1.45);
+        }
+        person(x, y + 30, 6.28, blue, -1, void 0, "talk", 0.65, 37);
+        person(x, y + 49, 6.66, red, 1, void 0, "talk", 0.65, 37);
+        panel(12, 74, 36, 44, teal, -1, 1.65);
+        panel(5, w - 5, 63, 68, teal, -1, 1.9);
+        for (const u of [6, w - 10]) panel(u, u + 4, 0, 64, blue, -1, 1.5);
+        panel(5, w - 5, 30, 36, teal, -1, 1.9);
+        person(x, y + 56, 5.99, gold, -1, void 0, "sell", 0.77);
+        panel(37, 78, 0, 13, red, -1, 1.7);
+        panel(35, 80, 12, 16, gold, -1, 1.7);
+        panel(26, 29, 0, 30, blue, -1, 1.5);
+        end();
+      }
+      if (open < 1) {
+        const h = 34 * open;
+        panel(6, w - 6, h, 34, paper, t);
+        for (let i = 1; i <= 6; i++) {
+          if (h + i * 5 < 34) wire([p(7, h + i * 5), p(w - 7, h + i * 5)], 1.4, t + 0.1 * i);
+        }
+      }
+      if (time > 3.39 && time < 6.46) {
+        for (let j = 0; j < 3; j++) {
+          const start = 3.39 + j * 0.24;
+          const k = at(start, 0.42) * (1 - at(5.94 - 0.26 * j, 0.52));
+          if (k <= 0) continue;
+          const h = 34 * j, H = h + 34 * k;
+          begin(k);
+          for (const u of [1, w / 2, w - 1]) {
+            wire([p(u, h, 2), p(u, H, 2), p(u, H, 17), p(u, h, 17)], 2.6);
+          }
+          for (const u of [1, w / 2]) {
+            const v = u + w / 2 - 1;
+            wire([p(u, h, 17), p(v, H, 17)], 1.7);
+            wire([p(v, h, 17), p(u, H, 17)], 1.7);
+          }
+          poly([p(-1, H, 0), p(w + 1, H, 0), p(w + 1, H, 18), p(-1, H, 18)], gold, 1.9);
+          panel(-1, w + 1, H - 5, H, blue, -1, 1.85, 18);
+          end();
+        }
+        for (const [u, z, start, sign] of [[68, 34, 3.92, 1], [23, 68, 4.22, -1]]) {
+          const k = at(start, 0.24) * (1 - at(5.21, 0.3));
+          if (k <= 0) continue;
+          const [a, b] = xy(...p(u, z, 11));
+          begin(k, translate(a, b), scale(sign * 0.89, 0.89));
+          wire2([[-6, 0], [-2, -14], [4, -14], [7, 0]], 3.7);
+          path("M-7 -11 L-5 -26 Q0 -29 5 -26 L7 -11Z", teal, 2);
+          dot(0, -32, 5.8, paper, 2);
+          path("M-7 -32 Q-6 -43 3 -39 Q7 -38 7 -33 L10 -32 L10 -30 L-7 -30Z", gold, 1.8);
+          const r = -31 + 6 * sin(7 * time + u);
+          wire2([[2, -23], [9, -19], [14, r + 7], [19, r + 4], [19, r]], 2.8);
+          path("M8 " + f(r - 4) + " h12 v6 h-12Z", red, 1.65);
+          end();
+        }
+      }
+      if (open > 0) {
+        begin(open);
+        wire([p(10, 39), p(10, 39, 20)], 2.6);
+        const [a, b] = xy(...p(10, 29, 17));
+        dot(a, b, 9.8, gold, 2.15);
+        path("M" + coord([a - 4, b - 2]) + "h8l-1 5h-6Z", paper, 1.35);
+        end();
+      }
+    }
+    function shopfront(x, y, w, t, col, side = 0) {
+      if (time < t) return;
+      const p = (u, d, h) => side ? [x + d, y + u, h] : [x + u, y + d, h];
+      const ramp = at(t, 0.48);
+      begin(ramp);
+      const [a, b] = p(0.63 * w, 6, 0);
+      person(a, b, t + 0.04, col, side ? -1 : 1, void 0, "sell", 0.9);
+      const len = w * 0.67;
+      const counter = (l, r, bottom, top, c) => {
+        const [u, v] = p(l, 10, bottom);
+        box(u, v, bottom, side ? 10 : r - l, side ? r - l : 10, top - bottom, -1, paper, side ? paper : c, side ? c : paper, 1.75);
+      };
+      counter(0, len, 0, 14, col);
+      counter(-1, len + 1, 13, 17, gold);
+      for (let i = 0; i < 7; i++) {
+        const [a2, b2] = xy(...p(4 + i * (len - 8) / 6, 15, 20));
+        dot(a2, b2, i % 2 ? 3.5 : 3.95, [gold, red, teal][i % 3], 1.26);
+      }
+      end();
+      awning(x, y, 37, w, 16, side, t + 0.06, col);
+    }
+    function terrace(x, y, t) {
+      if (time < t) return;
+      const k = at(t, 0.65);
+      begin(at(t, 0.34));
+      for (const i of [-1, 1]) {
+        const xx = x + i * 6, yy = y - i * 16;
+        const [u, v] = xy(xx, yy);
+        const h = at(t + 0.12, 0.3);
+        begin(h);
+        wire2([[u - 6, v], [u - 5, v - 11], [u + 5, v - 11], [u + 6, v]], 2.3);
+        ellipse(u, v - 11, 9, 4.6, teal, 1.8);
+        person(xx, yy, t + 0.25 + (i + 1) * 0.18, i === 1 ? gold : blue, -i, void 0, "sit", 0.9);
+        end();
+      }
+      const [cx, cy] = xy(x, y);
+      wire2([[cx, cy], [cx, cy - 57]], 3);
+      ellipse(cx, cy - 17, 17, 8, teal, 2);
+      for (const a of [-9, 7]) path("M" + coord([cx + a - 3, cy - 24]) + "h6l-1 7h-4Z", paper, 1.4);
+      const top = [cx, cy - 71];
+      const rim = (i) => [cx + 38 * k * cos(pi * i / 6), cy - 25 - 30 * k + 13 * k * sin(pi * i / 6)];
+      for (let i = 6; i < 18; i++) {
+        const a = rim(i), b = rim(i + 1);
+        const c = i % 2 ? paper : red;
+        line([top, a, b], 1.6, c, true);
+        if (i >= 12) line([a, b, [b[0], b[1] + 5], [a[0], a[1] + 5]], 1.5, c, true);
+      }
+      dot(...top, 2.6, gold, 1.5);
+      end();
+    }
+    function bench(x, y, t, col) {
+      if (time < t) return;
+      const k = at(t, 0.52);
+      begin(k, translate(0, -10 * (1 - k)));
+      for (const u of [x + 4, x + 55]) {
+        box(u, y, 0, 5, 13, 10, -1, ink, ink, ink, 1.6);
+        wire([[u + 2, y, 6], [u + 2, y, 26]], 2.6);
+      }
+      box(x, y, 15, 64, 3, 11, -1, col, col, paper, 1.85);
+      box(x, y, 8, 64, 15, 5, -1, col, col, paper, 1.9);
+      wire([[x, y + 7, 13], [x + 64, y + 7, 13]], 1.25);
+      end();
+    }
+    function tree(x, y, size, t, style = 0) {
+      if (time < t) return;
+      const [cx, cy] = xy(x, y);
+      const k = at(t, 0.43);
+      const compact = size < 0.5;
+      begin(k, translate(cx, cy), scale(size * (0.63 + 0.37 * k)));
+      if (!compact) {
+        path("M-11 0 Q-7 -3 -4 0 M4 1 Q9 -3 11 0", "none", 1.9);
+      }
+      const c = paper;
+      begin(1, translate(0, -21), scale(1 + 0.055 * sin(pi * k)), translate(0, 21));
+      if (style === 1) {
+        path("M-2 -17 C-19 -14 -29 -30 -19 -43 C-23 -60 -9 -72 3 -67 C17 -70 26 -54 20 -43 C32 -28 17 -12 -2 -17Z", c, 2.9);
+      } else if (style === 2) {
+        path("M0 -17 C-21 -13 -27 -28 -19 -39 C-28 -51 -15 -56 -14 -60 C-13 -78 12 -80 15 -59 C26 -49 22 -42 19 -38 C31 -25 15 -12 0 -17Z", c, 2.75);
+      } else {
+        path("M0 -17 C-10 -10 -24 -18 -23 -29 C-34 -35 -29 -51 -18 -53 C-17 -72 9 -78 17 -56 C32 -56 34 -37 24 -30 C29 -18 9 -10 0 -17Z", c, 2.8);
+      }
+      if (!compact) {
+        path("M-14 -45 q3 -8 9 -6 M5 -31 q3 4 7 -1", "none", 1.75);
+        if (style === 0 || style === 2) {
+          dot(8, -52, 3.5, paper, 1.5);
+          dot(-13, -35, 3.2, paper, 1.5);
+        } else {
+          path("M7 -49q4 -5 7 1", "none", 1.8);
+        }
+      }
+      end();
+      path("M0 0 Q-2 -17 0 -38 M-1 -20 Q-8 -21 -11 -27 M0 -29 Q7 -31 10 -39", "none", compact ? 4 : 3.15);
+      end();
+    }
+    function wire2(p, w = 2.3, c = ink) {
+      line(p, w, "none", false, c);
+    }
+    function lamp(x, y, t) {
+      const [cx, cy] = xy(x, y);
+      if (time < t) return;
+      begin(at(t, 0.46), translate(cx, cy));
+      wire2([[0, 0], [0, -55], [9, -60], [15, -57]], 2.4);
+      wire2([[-2, 0], [-2, -11]], 2);
+      ellipse(14, -56, 5, 3, paper, 1.8);
+      end();
+    }
+    function person(x, y, t, col, dir = 1, move = [0, 0, 1], act = "", s = 1, z = 0) {
+      if (time < t) return;
+      const k = cap((time - t) / move[2]), v = sin(k * pi * move[2] * 3);
+      const [u, h] = xy(x + move[0] * k, y + move[1] * k, z);
+      const walk = (move[0] || move[1]) && k < 1 ? v : 0;
+      const bob = act === "music" ? 2 * sin(8 * time) : 1.1 * Math.abs(walk);
+      begin(at(t, 0.4), translate(u, h), scale(dir * s, s));
+      const seated = act === "sit";
+      if (seated) {
+        wire2([[0, -13], [8, -10], [8, 0], [11, 0]], 3.4);
+        wire2([[-3, -13], [3, -8], [1, 1], [4, 2]], 3);
+      } else {
+        for (let l of [-1, 1]) {
+          const step = l * (2 + 5 * walk);
+          wire2([[l * 1.7, -15 - bob], [step * 0.56 + 1, -7 - bob], [step, 0], [step + 2, 0]], 3.25);
+        }
+      }
+      begin(1, translate(0, -bob + (seated ? 3 : 0)));
+      path("M-4 -27 Q0 -30 4 -27 L6 -13 L-5 -13 Z", col, 1.9);
+      dot(0, -33, 5, paper, 1.9);
+      path("M-5 -32C-8 -40 3 -41 6 -35L-1 -35L-3 -30Z", ink, 1.4);
+      const q = sin(time * 4 + x);
+      if (act === "sell" || seated || act === "talk") {
+        wire2([[-3, -25], [1, -19], [11, -23 + q * 2]], 2.6);
+        if (act === "sell") dot(11, -26 + q * 2, 3, gold);
+        if (seated) path("M8 -27 L14 -27 L13 -21 L9 -21Z", paper, 1.4);
+      } else if (act === "music") {
+        path("M1 -24 C-10 -33 -11 -12 0 -15 Q4 -16 5 -21 L15 -29 L13 -31 Z", gold, 1.9);
+        wire2([[-4, -25], [1, -19 + q * 2]], 2.8);
+        for (let n = 0; n < 2; n++) {
+          const d = (time * 1.2 + n * 0.5) % 1;
+          begin(Math.sin(pi * d), translate(8 + n * 8 + 7 * d, -42 - 24 * d));
+          dot(0, 0, 2.6, blue);
+          wire2([[2, 0], [2, -9], [6, -8]], 1.8);
+          end();
+        }
+      } else if (act === "wave") {
+        wire2([[-4, -25], [-8, -15]], 2.5);
+        wire2([[4, -24], [10, -30], [10 + 4 * q, -38]], 2.6);
+      } else {
+        wire2([[-3, -25], [-4 - walk * 5, -18], [-2 - walk * 7, -15]], 2.4);
+        wire2([[4, -25], [6 + walk * 5, -17]], 2.3);
+        if (act === "bag") path("M-12 -18L-5 -18L-5 -9L-13 -9Z", red, 1.7);
+      }
+      end();
+      end();
+    }
+    function bicycle(t) {
+      if (time < t) return;
+      const elapsed = 5.75, start = 559, finish = -22, y = 261;
+      const q = cap((time - t) / elapsed);
+      const x = start + (finish - start) * q;
+      const [u, h] = xy(x, y);
+      const a = (start - x) / 9.75;
+      const point = (d, z) => [-d, -0.55 * d - z];
+      const frame = (pts, r = 2.5) => wire2(pts.map(([d, z]) => point(d, z)), r);
+      begin(at(t, 0.32) * (1 - at(t + elapsed - 0.43, 0.43)), translate(u, h));
+      for (const d of [-15, 15]) {
+        const [xx, yy] = point(d, 10);
+        ellipse(xx, yy, 8.5, 10, paper, 2.35);
+        wire2([[xx - 8 * cos(a), yy + 9.5 * sin(a)], [xx + 8 * cos(a), yy - 9.5 * sin(a)]], 1.1);
+      }
+      frame([[-15, 10], [-6, 25], [0, 10], [-15, 10]]);
+      frame([[0, 10], [11, 24], [15, 10]]);
+      frame([[-6, 25], [11, 24], [11, 30], [15, 30]], 2.1);
+      frame([[-6, 25], [-7, 28], [-11, 28], [-3, 28]], 2.5);
+      const pedal = (phase) => [4 * cos(phase), 10 + 4 * sin(phase)];
+      for (const phase of [a + pi, a]) {
+        frame([[0, 10], pedal(phase)], 1.9);
+        frame([[-6, 28], [2 + 3 * cos(phase), 20 + 2 * sin(phase)], pedal(phase)], 3.25);
+      }
+      line([[-10, 28], [-2, 27], [7, 42], [0, 44]].map((v) => point(...v)), 2, paper, true);
+      dot(...point(6, 48), 5.2, paper, 2);
+      path("M-13 -53 Q-6 -61 0 -51Z", ink, 1.8);
+      frame([[3, 40], [7, 32], [14, 30]], 2.6);
+      end();
+    }
+    function tent(x, y, t, col) {
+      if (time < t) return;
+      begin(at(t, 0.6));
+      for (const i of [0, 46]) for (const j of [0, 32]) wire([[x + i, y + j], [x + i, y + j, 49]], 2.2);
+      person(x + 22, y + 14, t + 0.25, teal, 1, void 0, "sell");
+      box(x + 2, y + 22, 0, 42, 10, 17, t + 0.1, paper, col, paper);
+      for (let i = 0; i < 6; i++) {
+        const [a, b] = xy(x + 6 + i * 6, y + 28, 20);
+        dot(a, b, 3, i % 2 ? red : gold, 1);
+      }
+      const h = 47 + at(t, 0.7) * 7;
+      poly([[x - 4, y - 3, h], [x + 23, y + 16, h + 20], [x + 50, y - 3, h]], paper, 2);
+      for (let i = 0; i < 7; i++) {
+        const u = x - 4 + 54 * i / 7;
+        poly([[u, y + 35, h], [u + 54 / 7, y + 35, h], [x + 23, y + 16, h + 20]], i % 2 ? paper : col, 1.3);
+        poly([[u, y + 35, h], [u + 54 / 7, y + 35, h], [u + 54 / 7, y + 35, h - 6], [u, y + 35, h - 6]], i % 2 ? paper : col, 1.3);
+      }
+      poly([[x + 50, y + 35, h], [x + 23, y + 16, h + 20], [x + 50, y - 3, h]], col, 1.9);
+      poly([[x + 50, y + 35, h], [x + 50, y - 3, h], [x + 50, y - 3, h - 6], [x + 50, y + 35, h - 6]], paper, 1.8);
+      end();
+    }
+    function flags(x, y, len, t) {
+      if (time < t) return;
+      for (let i of [0, len]) wire([[x + i, y], [x + i, y, 74]], 2, t);
+      const p = (q, h) => [x + q * len, y, 73 - 12 * sin(pi * q) - h];
+      wire(Array.from({ length: 25 }, (_, i) => p(i / 24, 0)), 1.4, t + 0.21, 0.72);
+      for (let i = 0; i < 10; i++) {
+        const a = (i + 0.13) / 10;
+        poly([p(a, 0), p(a + 0.072, 0), p(a + 0.036, 10)], [red, gold, teal, blue][i % 4], 1.3, t + 0.36 + i * 0.067, 0.23);
+      }
+    }
+    function city() {
+      ground();
+      river();
+      rail();
+      outerBlocks();
+      building(7, 8, 103, 68, 3, 0.68, 2);
+      building(130, 34, 66, 88, 5, 0.53, 5);
+      building(12, 91, 99, 85, 2, 1.12, 0);
+      building(121, 132, 73, 44, 1, 1.37, 0);
+      shopfront(29, 176, 75, 4.32, red);
+      shopfront(133, 176, 54, 5.03, teal);
+      tree(13, 190, 0.85, 2.05);
+      person(41, 199, 4.3, gold, 1, [35, 0, 2.12], "bag");
+      person(128, 197, 3.5, blue, 1, [0, 0, 1], "wave");
+      person(182, 199, 5.1, red, -1, [-26, 0, 1.6], "talk");
+      lamp(90, 199, 1.9);
+      tree(200, 162, 0.91, 2, 2);
+      building(283, 4, 87, 60, 3, 0.89, 2);
+      person(275, 14, 4.6, paper, -1, [0, 129, 5.08], "", 0.85);
+      building(290, 75, 112, 96, 2, 1.51, 1);
+      shopfront(299, 171, 85, 5.21, blue);
+      terrace(430, 141, 6.14);
+      tree(407, 70, 0.86, 2.4);
+      tree(285, 187, 0.86, 2.45, 1);
+      lamp(275, 151, 2.74);
+      person(335, 195, 5.75, gold, 1, void 0, "bag");
+      person(395, 194, 4.7, teal, -1, [-39, 0, 2.84], "talk");
+      lamp(406, 198, 2.6);
+      person(199, 35, 6.64, teal, -1, [0, 38, 2.2], "talk", 0.86);
+      bicycle(3.44);
+      railings(270);
+      wire([[20, 368], [41, 368], [102, 368], [102, 302]], 1.4, 2.3, 0.9);
+      wire([[105, 415], [171, 415], [171, 400]], 1.4, 2.8, 0.7);
+      wire([[283, 416], [406, 416], [406, 323]], 1.4, 2.5, 0.9);
+      wire([[292, 407], [396, 407], [396, 358]], 1.2, 2.8, 0.94);
+      building(17, 282, 83, 78, 2, 1.76, 3);
+      shopfront(100, 294, 56, 5.45, teal, 1);
+      box(19, 365, 0, 56, 10, 11, 3.63);
+      for (let i = 0; i < 4; i++) tree(24 + i * 14, 369, 0.33, 3.64 + i * 0.09, i % 2);
+      tree(25, 387, 0.85, 2.76);
+      person(128, 285, 5.4, red, -1, [0, 29, 2.84], "bag");
+      person(150, 282, 8.05, gold, -1, void 0, "wave");
+      lamp(194, 276, 2.11);
+      tree(168, 340, 1.11, 2.84);
+      bench(111, 365, 4.68, gold);
+      person(128, 378, 5.31, teal, 1, void 0, "sit");
+      person(157, 378, 5.92, red, -1, void 0, "sit");
+      person(179, 407, 5.73, blue, -1, [0, -37, 2.98], "talk");
+      tree(90, 411, 0.77, 3.15, 1);
+      tree(164, 426, 0.69, 3.08, 2);
+      person(289, 386, 4.7, gold, 1, [0, -55, 5.3], "bag", 0.93);
+      person(195, 326, 5.4, paper, -1, [0, 88, 4.4], "", 0.83);
+      lamp(279, 290, 2.7);
+      tree(366, 308, 0.66, 3.1, 3);
+      tree(423, 326, 0.88, 3.4, 1);
+      tent(299, 291, 6.5, gold);
+      tent(365, 317, 6.84, teal);
+      person(300, 367, 5.9, blue, 1, [17, 0, 1.78], "bag");
+      person(361, 365, 6.15, red, -1, void 0, "talk");
+      person(299, 399, 6.44, red, 1, void 0, "music", 1.08);
+      person(403, 381, 6.8, blue, -1, [-18, 0, 1.5], "wave");
+      person(363, 399, 6.7, gold, -1, [-30, 0, 1.84], "wave", 0.76);
+      person(400, 405, 7.3, teal, -1, [-31, 0, 1.76], "wave", 0.69);
+      flags(281, 358, 127, 6.73);
+      forecourt();
+    }
+    if (time < 10.96) {
+      const k = at(10, 0.96);
+      begin(1, translate(450, 340), scale(0.774 - k * 0.065), translate(-450, -338));
+      city();
+      end();
+      if (k > 0) painter.fade(k);
+    }
+    if (time > 10.47) {
+      for (let i = 0; i < 4; i++) {
+        const x = 55 + i % 2 * 23, y = 21 + Math.floor(i / 2) * 27.5, k = at(10.47 + i * 0.137, 0.79);
+        const dx = (i % 2 === 0 ? -1 : 1) * (1 - k), dy = (i < 2 ? -1 : 1) * (1 - k);
+        begin(k * (1 - at(15.48, 0.52)), translate(450 + 66 * dx, 335 + 66 * dy), scale(7.6), translate(-78, -48.5));
+        mark(i, x, y, tones[i]);
+        end();
+      }
+    }
+  }
+
+
+  function createPainter(canvas) {
+    const ctx = canvas.getContext("2d", { alpha: false });
+    const mark = emblemPaths.map((d) => new Path2D(d));
+    function paint(fill, stroke, weight, k = 1, length = 0, path) {
+      if (fill !== "none") {
+        const opacity = ctx.globalAlpha;
+        if (k < 0.25) ctx.globalAlpha *= k * 4;
+        ctx.fillStyle = fill;
+        if (path) ctx.fill(path);
+        else ctx.fill();
+        if (k < 0.25) ctx.globalAlpha = opacity;
+      }
+      if (weight <= 0) return;
+      ctx.lineWidth = weight;
+      ctx.strokeStyle = stroke;
+      if (k < 1) ctx.setLineDash([length * k, length + 10]);
+      if (path) ctx.stroke(path);
+      else ctx.stroke();
+      if (k < 1) ctx.setLineDash([]);
+    }
+    const painter = {
+      translate: (x, y) => () => ctx.translate(x, y),
+      scale: (x, y = x) => () => ctx.scale(x, y),
+      begin(opacity = 1, ...ops) {
+        ctx.save();
+        ctx.globalAlpha *= opacity;
+        for (const op of ops) op();
+      },
+      end() {
+        ctx.restore();
+      },
+      path(d, fill, weight, stroke) {
+        paint(fill, stroke, weight, 1, 0, new Path2D(d));
+      },
+      line(points, w, fill, closed, color, k, length) {
+        ctx.beginPath();
+        ctx.moveTo(...points[0]);
+        for (let i = 1; i < points.length; i++) ctx.lineTo(...points[i]);
+        if (closed) ctx.closePath();
+        paint(fill, color, w, k, length);
+      },
+      ellipse(x, y, rx, ry, fill, w, color) {
+        ctx.beginPath();
+        ctx.ellipse(x, y, rx, ry, 0, 0, 2 * Math.PI);
+        paint(fill, color, w);
+      },
+      fade(k) {
+        ctx.save();
+        ctx.globalAlpha = k;
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, 900, 680);
+        ctx.restore();
+      },
+      mark(_i, x, y, color) {
+        ctx.beginPath();
+        ctx.rect(x, y, 23.03, 27.53);
+        ctx.clip();
+        ctx.fillStyle = color;
+        for (const path of mark) ctx.fill(path);
+      }
+    };
+    return {
+      resize() {
+        const ratio = Math.max(1.5, window.devicePixelRatio || 1);
+        const pixels = Math.min(width, Math.max(1, Math.round(canvas.clientWidth * ratio)));
+        if (canvas.width !== pixels) {
+          canvas.width = pixels;
+          canvas.height = Math.round(pixels * 34 / 45);
+        }
+      },
+      draw(time) {
+        ctx.setTransform(canvas.width / 900, 0, 0, canvas.height / 680, 0, 0);
+        ctx.lineJoin = "round";
+        ctx.lineCap = "round";
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, 900, 680);
+        scene(time, painter);
+      }
+    };
+  }
+
+
+  var host = document.getElementById("mm-home");
+  if (host && host.dataset.ready !== "yes") {
+    let swap = function() {
+      const next = otherLanguage();
+      const previous = one(".site-page");
+      previous.replaceWith(next);
+      alt.append(previous);
+    }, layout = function() {
+      const width2 = document.documentElement.clientWidth;
+      const edge = host.getBoundingClientRect().left - currentShift;
+      host.style.setProperty("--mm-width", width2 + "px");
+      currentShift = -edge;
+      host.style.setProperty("--mm-shift", currentShift + "px");
+    }, controls = function() {
+      const action = playing ? en ? "Pause" : "\u4E00\u6642\u505C\u6B62" : sceneIndex === 3 ? en ? "Replay" : "\u3082\u3046\u4E00\u5EA6\u898B\u308B" : en ? "Play" : "\u518D\u751F";
+      play.title = action;
+      play.setAttribute("aria-label", action);
+      play.innerHTML = playing ? pauseIcon : playIcon;
+      one(".scenes").setAttribute("aria-live", playing ? "off" : "polite");
+      jump.hidden = sceneIndex === 3;
+    }, draw = function() {
+      const n = time < 3.45 ? 0 : time < 6.66 ? 1 : time < 10.35 ? 2 : 3;
+      if (n !== sceneIndex) {
+        sceneIndex = n;
+        hero.dataset.scene = n;
+        scenes.forEach((s, i) => s.setAttribute("aria-hidden", i !== n));
+        choices.forEach((s, i) => s.setAttribute("aria-pressed", i === n));
+        controls();
+      }
+      const at = reduced.matches ? still[n] : time;
+      const now = at >= 11.7 && at < 15.48 ? 360 : Math.floor(at * fps);
+      if (frame === now) return;
+      painter.draw(at);
+      frame = now;
+    }, step = function(now) {
+      if (!host.isConnected) return;
+      time = (time + Math.max(0, now - prev) / 1e3) % duration;
+      prev = now;
+      draw();
+      request = requestAnimationFrame(step);
+    }, sync = function() {
+      cancelAnimationFrame(request);
+      prev = performance.now();
+      if (playing && visible && !document.hidden && host.isConnected) request = requestAnimationFrame(step);
+    }, resize = function() {
+      painter.resize();
+      frame = -1;
+      draw();
+    }, activate = function() {
+      en = one(".site-page").lang === "en";
+      hero = one(".motion-hero");
+      const canvas = one("canvas");
+      scenes = many(".scene");
+      choices = many("button.choice");
+      play = one(".playback");
+      jump = one(".jump");
+      painter = createPainter(canvas);
+      sizes.disconnect();
+      observer.disconnect();
+      sizes.observe(canvas);
+      observer.observe(hero);
+      sceneIndex = -1;
+      resize();
+      sync();
+    }, menu = function(open) {
+      if (open) one(".main-nav").classList.add("is-open");
+      else one(".main-nav").classList.remove("is-open");
+      const toggle = one(".menu-toggle");
+      toggle.setAttribute("aria-expanded", open);
+      toggle.setAttribute("aria-label", open ? en ? "Close menu" : "\u30E1\u30CB\u30E5\u30FC\u3092\u9589\u3058\u308B" : en ? "Open menu" : "\u30E1\u30CB\u30E5\u30FC\u3092\u958B\u304F");
+    }, moveTo = function(target) {
+      if (target) target.scrollIntoView({ block: "start", behavior: reduced.matches ? "instant" : "smooth" });
+    }, closeIfOutside = function(event) {
+      if (!one(".header-actions").contains(event.target) && one(".main-nav.is-open")) menu(false);
+    };
+    host.dataset.ready = "yes";
+    const one = (selector) => host.querySelector(selector);
+    const many = (selector) => [...host.querySelectorAll(selector)];
+    const alt = one("#mm-alt").content;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const initialLang = new URLSearchParams(location.search).get("lang");
+    const otherLanguage = () => alt.firstElementChild;
+    if (initialLang === "en") swap();
+    let currentShift = 0;
+    layout();
+    const outer = new ResizeObserver(layout);
+    outer.observe(document.documentElement);
+    if (host.parentElement) outer.observe(host.parentElement);
+    const still = [2.95, 5.82, 8.7, 12.4];
+    let time = 0.32, playing = true, visible = true, frame = -1, sceneIndex = -1, prev = 0, request = 0;
+    let en, hero, painter, choices, scenes, play, jump;
+    const pauseIcon = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>';
+    const playIcon = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1L15 8L3 15Z"/></svg>';
+    const sizes = new ResizeObserver(resize);
+    const observer = new IntersectionObserver((entries) => {
+      const entry = entries.find((e) => e.target === hero);
+      if (entry) {
+        visible = entry.isIntersecting;
+        sync();
+      }
+    });
+    host.addEventListener("click", (event) => {
+      const el = event.target.closest("button,a");
+      if (!el || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (el.matches(".menu-toggle")) {
+        menu(el.getAttribute("aria-expanded") !== "true");
+        return;
+      }
+      menu(false);
+      if (el.closest(".language-switch")) {
+        event.preventDefault();
+        const lang = el.lang;
+        if (lang === one(".site-page").lang) return;
+        swap();
+        activate();
+        menu(false);
+        one(".language-switch [aria-current]").focus({ preventScroll: true });
+        try {
+          const link = new URL(location.href);
+          if (lang === "en") link.searchParams.set("lang", "en");
+          else link.searchParams.delete("lang");
+          history.replaceState(history.state, "", link);
+        } catch {
+        }
+        return;
+      }
+      if (el === play) {
+        if (!playing && sceneIndex === 3) time = 0.32;
+        playing = !playing;
+        draw();
+        controls();
+        sync();
+        return;
+      }
+      if (el === jump || choices.includes(el)) {
+        playing = false;
+        time = still[el === jump ? 3 : choices.indexOf(el)];
+        draw();
+        controls();
+        sync();
+        if (el === jump) choices[3].focus({ preventScroll: true });
+        return;
+      }
+      const href = el.getAttribute("href");
+      if (href && href.startsWith("#mm-")) {
+        const target = one(href);
+        if (!target) return;
+        event.preventDefault();
+        moveTo(target);
+        if (el.classList.contains("skip-link")) {
+          target.tabIndex = -1;
+          target.focus({ preventScroll: true });
+        }
+      }
+    });
+    activate();
+    const abort = new AbortController();
+    const options = { signal: abort.signal };
+    document.addEventListener("pointerdown", closeIfOutside, options);
+    document.addEventListener("focusin", closeIfOutside, options);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && one(".main-nav.is-open")) {
+        menu(false);
+        one(".menu-toggle").focus();
+      }
+    }, options);
+    document.addEventListener("visibilitychange", sync, options);
+    window.addEventListener("pageshow", sync, options);
+    window.addEventListener("resize", layout, options);
+    reduced.addEventListener("change", resize, options);
+    const cleanup = new MutationObserver(() => {
+      if (host.isConnected) return;
+      abort.abort();
+      cancelAnimationFrame(request);
+      observer.disconnect();
+      sizes.disconnect();
+      outer.disconnect();
+      cleanup.disconnect();
+    });
+    cleanup.observe(document.body, { childList: true, subtree: true });
+  }
+})();
+
+</script>
+<!-- Icons
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+</body>
+</html>
